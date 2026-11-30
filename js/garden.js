@@ -12,9 +12,9 @@
  * highlight here sits top-left and every shadow falls bottom-right), clouds,
  * two ranges of hazy hills with round trees, a clipped hedge, a white picket
  * fence, a border of hollyhocks, tulips, daisies and lavender along it, the
- * mown lawn with its stripes and blades, a stepping-stone path, foreground
- * beds framing the bottom corners, a watering can and a terracotta pot, and
- * a soft vignette. A seeded RNG keyed on the size, so a resize repaints the
+ * mown lawn with its stripes and blades, a stepping-stone path, a watering
+ * can, a garden gnome with his spade and a terracotta pot standing behind
+ * the foreground beds that frame the bottom corners, and a soft vignette. A seeded RNG keyed on the size, so a resize repaints the
  * same garden rather than a new one.
  *
  * THE LIFE, on two canvases at 1× (small, soft things moving; sharpness buys
@@ -502,6 +502,133 @@ function pot(ctx, x, y, s, rand) {
   ctx.fillRect(x - s * 0.36, y - s * 0.7, s * 0.72, s * 0.03);
 }
 
+/*
+ * A garden gnome, standing at (x, y) on the lawn, s tall: boots, a blue
+ * coat with a belt, a white beard over it, a round nose and rosy cheeks
+ * under a tall red hat whose tip has flopped over. Glazed, as the real ones
+ * are: a highlight down the lit (left) side of the hat and coat.
+ */
+function gnome(ctx, x, y, s) {
+  ctx.save();
+  ctx.translate(x, y);
+  const u = s / 100; // drawn on a 100-unit-tall figure
+  ctx.fillStyle = 'rgba(25,50,15,0.35)';
+  ctx.beginPath();
+  ctx.ellipse(6 * u, 0, 30 * u, 6 * u, 0, 0, TAU);
+  ctx.fill();
+  // Boots.
+  ctx.fillStyle = '#4a2e1a';
+  for (const bx of [-11, 10]) {
+    ctx.beginPath();
+    ctx.ellipse(bx * u, -3 * u, 10 * u, 5 * u, 0, 0, TAU);
+    ctx.fill();
+  }
+  // The coat, a bell, lit from the left.
+  const coat = ctx.createLinearGradient(-22 * u, 0, 22 * u, 0);
+  coat.addColorStop(0, '#6f9ee0');
+  coat.addColorStop(0.35, '#3a6fb5');
+  coat.addColorStop(1, '#22457a');
+  ctx.fillStyle = coat;
+  ctx.beginPath();
+  ctx.moveTo(-23 * u, -5 * u);
+  ctx.quadraticCurveTo(-22 * u, -40 * u, -12 * u, -50 * u);
+  ctx.lineTo(12 * u, -50 * u);
+  ctx.quadraticCurveTo(22 * u, -40 * u, 23 * u, -5 * u);
+  ctx.closePath();
+  ctx.fill();
+  // Belt and buckle.
+  ctx.fillStyle = '#5a3a1c';
+  ctx.fillRect(-21 * u, -24 * u, 42 * u, 6 * u);
+  ctx.strokeStyle = '#f5c542';
+  ctx.lineWidth = 2 * u;
+  ctx.strokeRect(-4 * u, -25 * u, 8 * u, 8 * u);
+  // Arms: sleeves down the sides, hands holding a little spade.
+  ctx.fillStyle = '#2f5d9c';
+  for (const side of [-1, 1]) {
+    ctx.beginPath();
+    ctx.ellipse(side * 19 * u, -33 * u, 6 * u, 13 * u, side * -0.35, 0, TAU);
+    ctx.fill();
+  }
+  ctx.strokeStyle = '#8a8f94';
+  ctx.lineWidth = 2.2 * u;
+  ctx.beginPath();
+  ctx.moveTo(25 * u, -24 * u);
+  ctx.lineTo(31 * u, -2 * u);
+  ctx.stroke();
+  ctx.fillStyle = '#b9c2c8';
+  ctx.beginPath();
+  ctx.ellipse(32 * u, -1 * u, 4 * u, 6 * u, -0.25, 0, TAU);
+  ctx.fill();
+  ctx.fillStyle = '#f0bf98';
+  for (const side of [-1, 1]) {
+    ctx.beginPath();
+    ctx.arc(side * 23 * u, -23 * u, 4.5 * u, 0, TAU);
+    ctx.fill();
+  }
+  // The beard, white with a grey shade on the far side.
+  const beard = ctx.createLinearGradient(-14 * u, 0, 14 * u, 0);
+  beard.addColorStop(0, '#ffffff');
+  beard.addColorStop(0.6, '#f1efe8');
+  beard.addColorStop(1, '#c9c4b8');
+  ctx.fillStyle = beard;
+  ctx.beginPath();
+  ctx.moveTo(-15 * u, -58 * u);
+  ctx.quadraticCurveTo(-17 * u, -36 * u, 0, -22 * u);
+  ctx.quadraticCurveTo(17 * u, -36 * u, 15 * u, -58 * u);
+  ctx.closePath();
+  ctx.fill();
+  // The face between beard and hat: cheeks, eyes, the round nose.
+  ctx.fillStyle = '#f2c29b';
+  ctx.beginPath();
+  ctx.ellipse(0, -62 * u, 13 * u, 8 * u, 0, 0, TAU);
+  ctx.fill();
+  ctx.fillStyle = 'rgba(232,87,122,0.45)';
+  for (const side of [-1, 1]) {
+    ctx.beginPath();
+    ctx.arc(side * 8 * u, -59 * u, 3.4 * u, 0, TAU);
+    ctx.fill();
+  }
+  ctx.fillStyle = '#2f3b1f';
+  for (const side of [-1, 1]) {
+    ctx.beginPath();
+    ctx.arc(side * 5 * u, -64 * u, 1.6 * u, 0, TAU);
+    ctx.fill();
+  }
+  const nose = ctx.createRadialGradient(-1.5 * u, -61.5 * u, 0.5 * u, 0, -60 * u, 5 * u);
+  nose.addColorStop(0, '#ffd9c0');
+  nose.addColorStop(1, '#e0896a');
+  ctx.fillStyle = nose;
+  ctx.beginPath();
+  ctx.arc(0, -59.5 * u, 4.6 * u, 0, TAU);
+  ctx.fill();
+  // The hat: a tall cone, its tip flopped over to the right.
+  const hat = ctx.createLinearGradient(-15 * u, 0, 15 * u, 0);
+  hat.addColorStop(0, '#f2706a');
+  hat.addColorStop(0.35, '#d23a3a');
+  hat.addColorStop(1, '#8e1f22');
+  ctx.fillStyle = hat;
+  ctx.beginPath();
+  ctx.moveTo(-16 * u, -66 * u);
+  ctx.quadraticCurveTo(-12 * u, -88 * u, 2 * u, -100 * u);
+  ctx.quadraticCurveTo(14 * u, -104 * u, 19 * u, -94 * u);
+  ctx.quadraticCurveTo(10 * u, -92 * u, 9 * u, -84 * u);
+  ctx.quadraticCurveTo(14 * u, -74 * u, 16 * u, -66 * u);
+  ctx.quadraticCurveTo(0, -70 * u, -16 * u, -66 * u);
+  ctx.closePath();
+  ctx.fill();
+  // The glaze: a highlight down the lit side of the hat and the coat.
+  ctx.strokeStyle = 'rgba(255,255,255,0.45)';
+  ctx.lineWidth = 2 * u;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.moveTo(-10 * u, -70 * u);
+  ctx.quadraticCurveTo(-7 * u, -86 * u, 0, -95 * u);
+  ctx.moveTo(-17 * u, -10 * u);
+  ctx.quadraticCurveTo(-17 * u, -34 * u, -11 * u, -45 * u);
+  ctx.stroke();
+  ctx.restore();
+}
+
 function paint(ctx, w, h) {
   const rand = rng(Math.round(w) * 7919 + Math.round(h));
   const portrait = h > w;
@@ -535,6 +662,7 @@ function paint(ctx, w, h) {
   // top of the flowers).
   sunflower(ctx, w * 0.93, h - m * 0.06, m * 0.32);
   wateringCan(ctx, w * 0.12, h - m * 0.1, m * 0.14);
+  gnome(ctx, w * (portrait ? 0.3 : 0.26), h - m * 0.13, m * 0.19);
   pot(ctx, w * 0.82, h - m * 0.08, m * 0.13, rand);
   border(ctx, -m * 0.05, w * (portrait ? 0.3 : 0.22), h + m * 0.02, m * 0.16, rand);
   border(ctx, w * (portrait ? 0.72 : 0.8), w + m * 0.05, h + m * 0.02, m * 0.16, rand);

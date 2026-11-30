@@ -44,7 +44,6 @@ kjenne
 stå
 klare
 folk
-død
 vei
 ting
 sted
@@ -87,7 +86,6 @@ hele
 ringe
 kjøre
 hete
-skyte
 synes
 problem
 lage
@@ -183,7 +181,6 @@ faktisk
 lure
 del
 bilde
-dum
 lang
 sjanse
 husk
@@ -195,7 +192,6 @@ helt
 forlate
 liten
 historie
-våpen
 dollar
 sjekke
 stoppe
@@ -225,7 +221,6 @@ telefon
 unge
 riktig
 stjele
-krig
 forsvinne
 rolig
 falle
@@ -234,7 +229,6 @@ klokke
 prate
 lyve
 land
-hate
 fri
 søster
 skole
@@ -266,11 +260,9 @@ utrolig
 verden
 åpne
 avtale
-fengsel
 trygg
 åpen
 tur
-blod
 selvsagt
 vond
 kul
@@ -281,7 +273,6 @@ pen
 kar
 starte
 tape
-angripe
 takke
 slutt
 person
@@ -414,7 +405,6 @@ kontakt
 skynde
 bein
 hende
-drink
 soldat
 mål
 leie
@@ -462,7 +452,6 @@ kald
 levere
 kontroll
 poeng
-offer
 beholde
 tøff
 ende
@@ -515,7 +504,6 @@ overraske
 vennlig
 dekke
 fall
-arrestere
 selskap
 drømme
 lyd
@@ -542,7 +530,6 @@ ond
 søke
 spill
 kysse
-bombe
 plage
 nydelig
 kraft
@@ -553,7 +540,6 @@ finn
 tilby
 sjel
 vill
-såre
 kamera
 hilse
 fjerne
@@ -598,7 +584,6 @@ skrike
 rømme
 unngå
 moro
-suge
 stige
 kontakte
 oberst
@@ -617,8 +602,6 @@ mark
 forberede
 avslutte
 trene
-stygg
-true
 vaske
 lunsj
 forferdelig
@@ -626,7 +609,6 @@ tegn
 hull
 sikkerhet
 rik
-røyke
 forrige
 vegg
 presse
@@ -713,7 +695,6 @@ begå
 helg
 skifte
 gjeng
-vin
 engelsk
 advare
 press
@@ -729,7 +710,6 @@ mobil
 grønn
 slett
 skuffe
-begrave
 lett
 puste
 straffe
@@ -776,7 +756,6 @@ mester
 deilig
 amerikaner
 studere
-sprenge
 ekteskap
 kode
 blomst
@@ -799,7 +778,6 @@ egg
 politimann
 port
 fisk
-skudd
 blande
 utføre
 mangle
@@ -825,7 +803,6 @@ radio
 elskling
 frihet
 tillate
-lik
 bite
 fjell
 major
@@ -880,7 +857,6 @@ samarbeide
 pause
 tenne
 posisjon
-grusom
 utsette
 slite
 kjøtt
@@ -933,7 +909,6 @@ toalett
 jage
 resultat
 halvpart
-forbrytelse
 ulovlig
 løsning
 kart
@@ -950,7 +925,6 @@ forskjellig
 kne
 adjø
 kyss
-tiltale
 skitten
 male
 kollega
@@ -970,14 +944,12 @@ avbryte
 brann
 lukte
 kopp
-kreft
 skritt
 tidspunkt
 fullstendig
 jakke
 blind
 respektere
-feit
 latterlig
 matt
 forby
@@ -989,9 +961,7 @@ utmerke
 kjekk
 seier
 samtidig
-begravelse
 utnytte
-fordømme
 prins
 ansvarlig
 skygge
@@ -1013,11 +983,9 @@ forklaring
 heks
 krysse
 villig
-sår
 sjelden
 flyplass
 vind
-djevel
 mektig
 stans
 smak
@@ -1025,7 +993,6 @@ titt
 skjære
 velsigne
 plukke
-blø
 svømme
 utstyr
 skjorte
@@ -1035,7 +1002,6 @@ elendig
 rote
 hage
 krone
-bryst
 gjete
 norsk
 kose
@@ -1063,7 +1029,6 @@ hud
 komplisere
 menneskelig
 koble
-slave
 gjette
 trapp
 gård
@@ -1082,8 +1047,6 @@ mareritt
 planet
 motor
 kilometer
-grav
-demon
 russisk
 kontrakt
 klok
@@ -1115,7 +1078,6 @@ teori
 russer
 språk
 spøkelse
-hevn
 leir
 øve
 berømme
@@ -1144,12 +1106,10 @@ skulder
 bjørn
 dobbel
 stinke
-vold
 lokal
 dyktig
 gris
 etterforske
-teit
 lærer
 forsikre
 heve
@@ -1168,11 +1128,9 @@ knytte
 overgi
 signere
 plassere
-kriminell
 ulv
 forbli
 kunst
-tosk
 anelse
 naturlig
 regning
@@ -1242,13 +1200,11 @@ skinne
 tilstand
 tvil
 forhandle
-gissel
 inngå
 angå
 samfunn
 hytte
 sinn
-elsker
 galskap
 tett
 tropp
@@ -1266,13 +1222,11 @@ knapp
 pose
 sofa
 overse
-fornærme
 romantisk
 størrelse
 urolig
 behandling
 mate
-sorg
 verdi
 ran
 støte
@@ -1294,7 +1248,6 @@ krav
 knekke
 åpenbar
 rede
-ofre
 innblande
 dusj
 ferd
@@ -1314,7 +1267,6 @@ informere
 ape
 tynn
 snø
-dødelig
 risiko
 rase
 nakke
@@ -1325,7 +1277,6 @@ stirre
 skalle
 synke
 desperat
-åsted
 døgn
 våt
 seile
@@ -1343,7 +1294,6 @@ skamme
 klandre
 overtale
 trening
-frekk
 evighet
 mannskap
 rulle
@@ -1352,7 +1302,6 @@ politikk
 oppdra
 sky
 samvittighet
-tåpelig
 mur
 dekning
 sliten
@@ -1368,7 +1317,6 @@ beskyttelse
 forandring
 motsette
 kraftig
-sigarett
 ekspert
 mars
 skummel
@@ -1380,9 +1328,7 @@ stilig
 vinter
 triks
 heis
-utro
 forfatter
-hat
 lekse
 vidunderlig
 virus
@@ -1404,7 +1350,6 @@ olje
 klemme
 svinge
 total
-bevæpne
 forfølge
 basere
 gress
@@ -1432,7 +1377,6 @@ operere
 bestå
 streng
 insistere
-spy
 erklære
 stue
 parti
@@ -1451,7 +1395,6 @@ ambulanse
 zombie
 definitiv
 bomme
-drukne
 beundre
 stile
 pilot
@@ -1460,15 +1403,12 @@ kur
 nysgjerrig
 kaos
 konkurranse
-pågripe
 drage
 knipe
 regn
-jomfru
 junior
 beordre
 pinlig
-løslate
 borgermester
 kino
 lager
@@ -1477,7 +1417,6 @@ barnebarn
 fil
 negativ
 rakett
-hevne
 sykepleier
 april
 nabolag
@@ -1491,13 +1430,10 @@ myk
 kanal
 tørr
 konto
-avhøre
-sinnssyk
 lås
 favoritt
 populær
 bensin
-kvalm
 bevare
 arve
 pastor
@@ -1515,7 +1451,6 @@ diamant
 forræder
 trolig
 pipe
-champagne
 uttrykke
 metode
 skarp
@@ -1526,12 +1461,10 @@ skapning
 spansk
 fornuftig
 drakt
-ydmyke
 utfordre
 ryke
 kommando
 univers
-alkohol
 mil
 bibliotek
 ekstrem
@@ -1543,7 +1476,6 @@ misforstå
 låt
 sal
 anledning
-forgifte
 gass
 karakter
 smitte
@@ -1585,12 +1517,9 @@ lokke
 utsikt
 tyde
 taxi
-forbryter
-feiging
 mus
 sjokk
 hell
-avfyre
 avhengig
 registrere
 innside
@@ -1623,7 +1552,6 @@ garasje
 koke
 kvartal
 eksplosjon
-sprit
 tørst
 bonde
 forsinke
@@ -1644,9 +1572,7 @@ katastrofe
 århundre
 lyn
 skjold
-taper
 halvtime
-svette
 rock
 høyde
 flamme
@@ -1683,13 +1609,10 @@ bakgrunn
 putte
 kyst
 unik
-lidelse
 kant
-feig
 mase
 trives
 våg
-overfalle
 bekymring
 måltid
 tegning
@@ -1833,7 +1756,6 @@ tittel
 flukt
 opptre
 daglig
-spytte
 sta
 lekke
 hanske
@@ -1848,7 +1770,6 @@ sesong
 stolthet
 marine
 samling
-håndjern
 latter
 glo
 krise
@@ -1862,8 +1783,6 @@ arr
 steke
 barbere
 frakte
-galning
-brutal
 passasjer
 sete
 utløse
@@ -1914,7 +1833,6 @@ rektor
 trang
 rådgiver
 september
-forhøre
 bøye
 hilsen
 distrahere
@@ -1939,7 +1857,6 @@ dansk
 pil
 dagbok
 vokte
-banne
 misse
 aktivitet
 intelligent
@@ -1954,7 +1871,6 @@ biff
 uttale
 hyre
 høflig
-patetisk
 skjerm
 fokus
 admiral
@@ -1973,7 +1889,6 @@ mikrofon
 reklame
 dusin
 kjempefin
-voldelig
 julenisse
 presis
 grunnlegge
@@ -1985,17 +1900,14 @@ søle
 anonym
 tvilling
 odds
-kjefte
 lind
 grå
 hovedkvarter
 hammer
 arbeider
-angrep
 minister
 vekt
 dyrke
-deprimere
 håndkle
 kusine
 borger
@@ -2067,7 +1979,6 @@ vert
 tragedie
 tålmodig
 gæren
-dødsfall
 friste
 kors
 nerve
@@ -2082,9 +1993,7 @@ mistanke
 tema
 støv
 ambassade
-alibi
 slitsom
-fet
 kongress
 løve
 elektrisk
@@ -2094,7 +2003,6 @@ dessert
 isolere
 utseende
 riste
-blodig
 antagelig
 distrikt
 innbygger
@@ -2106,7 +2014,6 @@ sti
 livredd
 ordfører
 tåre
-skytter
 grille
 inspektør
 godteri
@@ -2121,7 +2028,6 @@ flat
 brett
 privatliv
 avslå
-truse
 tyste
 evakuere
 japansk
@@ -2140,7 +2046,6 @@ oktober
 frigjøre
 pensjonere
 kommunisere
-uhøflig
 fødselsdag
 terapi
 mai
@@ -2169,7 +2074,6 @@ flue
 uhyre
 hai
 heie
-homofil
 pave
 glimre
 sminke
@@ -2185,7 +2089,6 @@ trøste
 bokstav
 helbrede
 skjegg
-anholde
 periode
 bikkje
 tekste
@@ -2238,7 +2141,6 @@ tilfeldighet
 kjeks
 sjenere
 koordinat
-edru
 kredittkort
 sentral
 dusje
@@ -2257,12 +2159,10 @@ aske
 katte
 juni
 engasjere
-dumme
 november
 videregående
 undertøy
 hue
-flørte
 drone
 samarbeid
 tåke
@@ -2273,16 +2173,13 @@ stave
 utelukke
 genser
 fødsel
-kriminalitet
 bagasjerom
 geit
 etterlyse
 fiendtlig
 introdusere
 menig
-lidenskap
 passord
-varetekt
 hul
 dal
 innflytelse
@@ -2292,8 +2189,6 @@ miljø
 design
 revolusjon
 undervurdere
-utrydde
-ruse
 omgi
 protest
 etterretning
@@ -2334,7 +2229,6 @@ tygge
 lån
 behagelig
 forbinde
-pine
 kveg
 safe
 tyveri
@@ -2364,13 +2258,11 @@ svindel
 innsette
 løsne
 benytte
-kasino
 oversettelse
 behage
 pirat
 lyde
 vokter
-pyse
 arkiv
 moden
 bru
@@ -2401,7 +2293,6 @@ mobiltelefon
 skuespill
 korporal
 moral
-rulleblad
 bore
 slette
 solid
@@ -2409,16 +2300,13 @@ farte
 elefant
 ford
 motsetning
-ynkelig
 forfremme
 konflikt
 forholde
 gitar
 kopiere
-blødning
 insekt
 mistenkelig
-strupe
 sløse
 ete
 oksygen
@@ -2438,7 +2326,6 @@ utgi
 engelskmann
 verdighet
 bremse
-gangster
 sokk
 leke
 ledetråd
@@ -2466,7 +2353,6 @@ kompani
 uendelig
 erte
 dramatisk
-kondolere
 mel
 skjønn
 innbille
@@ -2491,15 +2377,12 @@ nøtt
 kostyme
 jukse
 marsjere
-avdød
-bilulykke
 frakk
 nettverk
 overvelde
 bløff
 sau
 skift
-pest
 plukk
 ven
 kritisk
@@ -2510,11 +2393,9 @@ glatt
 bacon
 bone
 potte
-misbruke
 seremoni
 sjakk
 skyve
-mafia
 negl
 smell
 springe
@@ -2537,7 +2418,6 @@ skjerpe
 rang
 salat
 uflaks
-kidnapping
 cola
 kjærlig
 pannekake
@@ -2545,7 +2425,6 @@ varsle
 døpe
 aksent
 standard
-tjukk
 velte
 befale
 tannlege
@@ -2558,7 +2437,6 @@ grov
 enestående
 minus
 underholde
-koma
 regnskap
 søk
 erobre
@@ -2577,12 +2455,9 @@ kjip
 skrape
 forræderi
 romkamerat
-anfall
 avlytte
 bakdør
-granat
 aktor
-væpne
 sykle
 rutine
 vår
@@ -2629,7 +2504,6 @@ hvil
 avskyelig
 investering
 kvalitet
-verdenskrig
 kabel
 studie
 gjerning
@@ -2645,7 +2519,6 @@ synde
 utnevne
 brønn
 iskrem
-pub
 pakk
 finansiere
 testamente
@@ -2658,7 +2531,6 @@ kampanje
 korrupt
 etablere
 spenn
-sigar
 udødelig
 undergang
 konvolutt
@@ -2695,7 +2567,6 @@ tonn
 vaktmester
 befolkning
 januar
-kirkegård
 rytter
 uavhengig
 duft
@@ -2733,7 +2604,6 @@ kjendis
 golf
 skylle
 pynte
-kausjon
 klø
 kombinasjon
 konkurs
@@ -2758,7 +2628,6 @@ knele
 akutt
 trosse
 matte
-arrest
 soloppgang
 absurd
 blodtrykk
@@ -2791,7 +2660,6 @@ blunke
 festlig
 definere
 potensial
-flå
 gjennomsøke
 sykestue
 formell
@@ -2816,7 +2684,6 @@ rekord
 ånde
 kai
 frø
-bartender
 ferge
 teknikk
 juice
@@ -2832,7 +2699,6 @@ tommel
 kjemisk
 bonus
 grunnlag
-sprengstoff
 profet
 pensjon
 debatt
@@ -2896,7 +2762,6 @@ håndledd
 såpe
 tekniker
 øks
-abort
 blondine
 forskudd
 pels
@@ -2945,7 +2810,6 @@ kikk
 overlevere
 avslappet
 krabbe
-begjære
 kjøpesenter
 trygghet
 score
@@ -2974,7 +2838,6 @@ slakter
 begavet
 bisk
 dam
-likhus
 omtenksom
 infisere
 hedre
@@ -3000,8 +2863,6 @@ programmere
 logg
 arrogant
 kardinal
-simpel
-dass
 brie
 komplett
 stevnemøte
@@ -3009,7 +2870,6 @@ tvilsom
 anstendig
 inntrenger
 sammentreff
-løgner
 godhet
 gram
 investor
@@ -3019,8 +2879,6 @@ vaksine
 instruksjon
 lokalisere
 stråling
-puppe
-torpedo
 greve
 stokk
 database
@@ -3048,7 +2906,6 @@ forsterke
 svimmel
 euro
 søsken
-ubevæpnet
 usannsynlig
 protokoll
 klipp
@@ -3064,13 +2921,11 @@ autoritet
 signatur
 uunngåelig
 opplagt
-poker
 spyd
 åndelig
 overveie
 esel
 spade
-alkoholiker
 dyrehage
 generator
 sanse
@@ -3091,7 +2946,6 @@ lokale
 justere
 baksete
 sjarm
-fornærmelse
 innlegge
 høl
 begeistre
@@ -3122,7 +2976,6 @@ vanvidd
 galakse
 muslim
 sommerfugl
-utpressing
 virkning
 visdom
 ærlighet
@@ -3141,7 +2994,6 @@ butler
 husarrest
 relevant
 veie
-kjønn
 ake
 veldedighet
 tyster
@@ -3178,7 +3030,6 @@ klargjøre
 mistenksom
 politimester
 forbause
-avtrekker
 booke
 ussel
 styr
@@ -3187,7 +3038,6 @@ bestikkelse
 heftig
 julaften
 skjenke
-atombombe
 jordskjelv
 potensiell
 smug
@@ -3196,7 +3046,6 @@ blek
 maling
 rådhus
 sjuk
-avhør
 flyktning
 hushjelp
 redaktør
@@ -3208,7 +3057,6 @@ reserve
 forfremmelse
 opptreden
 sympati
-krige
 dømmekraft
 erstatning
 utstilling
@@ -3238,7 +3086,6 @@ intern
 opera
 ryggsekk
 business
-fjols
 forflytte
 praksis
 skli
@@ -3250,7 +3097,6 @@ frisyre
 messe
 romersk
 rustning
-slim
 belønne
 telegram
 turnere
@@ -3272,9 +3118,7 @@ avle
 kurr
 muldyr
 transportere
-dynamitt
 gjennombrudd
-missil
 boble
 funksjon
 pus
@@ -3283,14 +3127,12 @@ karantene
 blokk
 kvikk
 atferd
-medskyldig
 prioritere
 vitnemål
 reservere
 mast
 bedøve
 blanding
-intim
 suspendere
 underskrift
 vanære
@@ -3301,7 +3143,6 @@ livsstil
 medarbeider
 månedsvis
 villmark
-spytt
 brød
 garde
 kurv
@@ -3339,7 +3180,6 @@ kupp
 rim
 hogge
 banan
-depresjon
 fremskritt
 servitør
 turnering
@@ -3357,7 +3197,6 @@ anerkjenne
 søker
 sivilisere
 tilbe
-underbukse
 sludder
 hole
 munter
@@ -3433,7 +3272,6 @@ tegneserie
 varte
 skrift
 funn
-skyter
 harmløs
 hovedstad
 omtale
@@ -3441,13 +3279,11 @@ redsel
 tang
 dristig
 kalender
-sinke
 anmeldelse
 avling
 lommelykt
 påføre
 resepsjon
-slagmark
 lår
 ensomhet
 institusjon
@@ -3456,11 +3292,9 @@ sandwich
 utsøkt
 kryss
 nære
-mobbe
 tappe
 strekk
 disk
-angst
 patriot
 slagsmål
 styring
@@ -3484,7 +3318,6 @@ bivirkning
 forkle
 eskortere
 eng
-nattklubb
 lufte
 motivere
 jarl
@@ -3502,7 +3335,6 @@ republikk
 rovdyr
 seer
 underrette
-bakhold
 forespørsel
 fremtidig
 tomat
@@ -3515,7 +3347,6 @@ regiment
 overreagere
 rekkefølge
 alv
-borgerkrig
 flytur
 manuell
 troverdig
@@ -3539,7 +3370,6 @@ kompleks
 privilegium
 hinder
 bunker
-påkjøre
 forplikte
 arv
 avskjed
@@ -3548,14 +3378,12 @@ harddisk
 holden
 infiltrere
 kryp
-fengsle
 kjerre
 drag
 fallskjerm
 frost
 digital
 eksakt
-obduksjon
 plattform
 polsk
 primitiv
@@ -3571,17 +3399,14 @@ individ
 innfødt
 overtid
 skriftlig
-omkomme
 ski
 fersking
 mais
 nødstilfelle
 oransje
 republikaner
-skuddsikker
 lune
 rocke
-tåpe
 kapre
 albue
 betydelig
@@ -3590,7 +3415,6 @@ fotspor
 kjøretur
 leksjon
 overtak
-kloakk
 lyge
 fade
 sentimental
@@ -3600,7 +3424,6 @@ dyster
 erme
 redning
 knope
-håne
 syre
 bedrager
 betraktning
@@ -3616,7 +3439,6 @@ konsept
 konvoi
 mure
 dobbelt
-knerte
 digger
 bløffe
 forlenge
@@ -3642,14 +3464,12 @@ tøy
 bind
 kammer
 strande
-lovbrudd
 romer
 kry
 støt
 avstemning
 bønnfalle
 forvei
-kartell
 skala
 utlevere
 vers
@@ -3684,7 +3504,6 @@ engstelig
 kjemi
 nytelse
 uskyld
-beruse
 fremragende
 isolat
 sump
@@ -3694,11 +3513,9 @@ bataljon
 container
 frifot
 sabotere
-slaveri
 stefar
 synsk
 stump
-svulst
 æresord
 herje
 lem
@@ -3736,7 +3553,6 @@ tanks
 uviktig
 eskorte
 lytter
-pung
 steike
 rente
 fantasere
@@ -3744,7 +3560,6 @@ feiring
 integritet
 observasjon
 påminnelse
-udugelig
 ugle
 dinosaur
 rynke
@@ -3757,7 +3572,6 @@ jet
 renvaske
 utpeke
 svindle
-gamble
 kjøp
 barbar
 ekspedisjon
@@ -3772,7 +3586,6 @@ pakt
 bass
 bortskjemt
 fagforening
-uforskammet
 sake
 oppdatering
 kople
@@ -3790,9 +3603,7 @@ gap
 alias
 balltre
 legendarisk
-rasistisk
 trivelig
-dolk
 bedømme
 lobby
 sær
@@ -3806,7 +3617,6 @@ kølle
 prioritet
 taushet
 dokke
-arrestordre
 grotte
 hissig
 metafor
@@ -3814,7 +3624,6 @@ nåtid
 oppfordre
 oppløse
 orkan
-respektløs
 uvær
 fløte
 auksjon
@@ -3845,7 +3654,6 @@ maskere
 asiatisk
 babord
 besittelse
-detonere
 engste
 flaggermus
 fristelse
@@ -3860,7 +3668,6 @@ skramme
 gradere
 bakterie
 bjelle
-drikking
 fysikk
 solo
 solskinn
@@ -3910,7 +3717,6 @@ yoga
 forlover
 sladder
 brakke
-fyll
 juks
 part
 arrangement
@@ -3928,17 +3734,14 @@ klore
 europeisk
 forgude
 gjenoppta
-leiesoldat
 punktum
 revisor
 revurdere
 alligator
 anmodning
 appelsin
-dødsårsak
 hann
 kassett
-terror
 forfar
 seire
 sten
@@ -4015,7 +3818,6 @@ bjeffe
 beherske
 fordele
 krympe
-sniffe
 piske
 horisont
 immun
@@ -4029,10 +3831,8 @@ vedkomme
 maur
 bly
 brorskap
-levning
 likegyldig
 referanse
-møkk
 brette
 streik
 sluke
@@ -4068,7 +3868,6 @@ forbilde
 indikere
 innføre
 kåpe
-stridsvogn
 innsikt
 temme
 etterfølge
@@ -4088,7 +3887,6 @@ engasjement
 gribb
 hengivenhet
 levering
-martyr
 mesterverk
 påta
 nedlate
@@ -4123,7 +3921,6 @@ frisør
 galehus
 hellighet
 rippe
-sikle
 diktere
 taue
 brøle
@@ -4139,7 +3936,6 @@ streve
 lus
 veksle
 bygg
-krigsrett
 labyrint
 oppfyllelse
 utgave
@@ -4149,19 +3945,16 @@ pol
 utøve
 pip
 araber
-avlive
 bortreist
 departement
 immunitet
 jordbær
 kapell
-terrorisme
 velkomst
 klone
 dyppe
 skaper
 adrenalin
-dumming
 falk
 grunnlov
 pasta
@@ -4177,13 +3970,11 @@ bukt
 rotere
 millionær
 næring
-psykotisk
 utdanning
 utmatte
 adel
 bankkonto
 komedie
-siktelse
 søksmål
 undervisning
 kompromiss
@@ -4194,7 +3985,6 @@ smiske
 lund
 flyge
 arena
-artilleri
 dings
 gjenferd
 hurtig
@@ -4215,7 +4005,6 @@ beleilig
 kystvakt
 legion
 tredjedel
-kidnapper
 skrifte
 lovforslag
 stimulere
@@ -4232,23 +4021,19 @@ laser
 tråkk
 kor
 nikke
-atomvåpen
 terning
 gryte
 litteratur
 magnetisk
-rasist
 smittsom
 sofistikert
 stabilisere
 stødig
-tobakk
 upålitelig
 sakke
 rabatt
 hengiven
 ideell
-kaliber
 kråke
 nedtelling
 saftig
@@ -4264,7 +4049,6 @@ alminnelig
 gartner
 nettsted
 respektabel
-tarm
 usedvanlig
 veteran
 ypperlig
@@ -4300,7 +4084,6 @@ briste
 ventil
 damp
 diplomatisk
-grusomhet
 ingrediens
 krampe
 leverandør
@@ -4360,8 +4143,6 @@ sovjetisk
 tidsspørsmål
 utålmodig
 speile
-traume
-stønne
 avfall
 ballett
 nybegynner
@@ -4379,7 +4160,6 @@ tyngdekraft
 panel
 forfader
 kryptere
-attentat
 halsbånd
 nytteløs
 prestasjon
@@ -4403,10 +4183,8 @@ shilling
 klype
 sirene
 saft
-tukle
 forsendelse
 gjenforene
-injisere
 juletre
 morfar
 relativ
@@ -4440,7 +4218,6 @@ giftering
 høylytt
 initiativ
 kynisk
-morderisk
 prøvelse
 sjørøver
 terminal
@@ -4449,7 +4226,6 @@ kute
 kvart
 brase
 ull
-svett
 spane
 avsnitt
 gjennomskue
@@ -4468,7 +4244,6 @@ hovedrolle
 respons
 ramle
 app
-dumhet
 feiltakelse
 fryktløs
 hingst
@@ -4491,7 +4266,6 @@ agenda
 ekskjæreste
 innvendig
 klasserom
-livmor
 oppgjør
 blære
 norm
@@ -4508,7 +4282,6 @@ glimte
 rykk
 bås
 rigge
-tufs
 bakrom
 mustang
 møtested
@@ -4542,12 +4315,10 @@ minske
 syndebukk
 trailer
 valuta
-angriper
 kube
 dus
 suse
 oppdiktet
-bombing
 forbud
 fylke
 håndfull
@@ -4561,7 +4332,6 @@ foss
 ekko
 eksellense
 faktor
-forvaring
 katastrofal
 krystall
 offentlighet
@@ -4606,7 +4376,6 @@ konservativ
 liberal
 oppsigelse
 peanøttsmør
-pågripelse
 smadre
 anlegge
 pepper
@@ -4626,7 +4395,6 @@ diplomat
 getto
 komet
 puslespill
-røyking
 spak
 uutholdelig
 skur
@@ -4637,21 +4405,15 @@ konfiskere
 puck
 sengetid
 understreke
-vulgær
 armere
-urin
-overfall
 smed
 sonde
 mort
 brosjyre
-drapssak
 fenomen
 livsfarlig
-overkjøre
 plystre
 rubin
-rødvin
 akt
 bukk
 fremstille
@@ -4732,10 +4494,8 @@ snitt
 designe
 klinge
 akseptabel
-ecstasy
 gral
 inngrep
-krigsskip
 lærling
 løp
 motivasjon
@@ -4747,9 +4507,7 @@ ugift
 utsolgt
 varg
 anker
-forhør
 assistanse
-konjakk
 optimistisk
 rasmus
 bedrageri
@@ -4772,11 +4530,8 @@ bærbar
 innesperret
 kunstverk
 statsborger
-trakassere
 troverdighet
-skjelle
 framstå
-kujon
 gammal
 bankboks
 byttehandel
@@ -4800,7 +4555,6 @@ gjenforening
 krukke
 maksimal
 nyfødt
-nykter
 omvei
 shorts
 smurf
@@ -4809,7 +4563,6 @@ karate
 balansere
 avkall
 bemanne
-dreping
 fasade
 fjernsyn
 folkemengde
@@ -4835,7 +4588,6 @@ avslag
 hodeskalle
 programvare
 vitamin
-tjukke
 nybygger
 lodd
 løv
@@ -4844,7 +4596,6 @@ fisketur
 framtidig
 hjemby
 høyesterett
-junkie
 lederskap
 mesterskap
 primær
@@ -4856,13 +4607,10 @@ pelle
 asteroide
 ideal
 kollektiv
-korsfeste
 hjernevaske
-partere
 pell
 arbeidstid
 barnevern
-klå
 likedan
 maskinrom
 påfyll
@@ -4893,11 +4641,8 @@ turne
 bark
 vesle
 kløft
-avhengighet
 bedrive
-drapsforsøk
 entusiasme
-fortvilelse
 grind
 hyllest
 intuisjon
@@ -4918,7 +4663,6 @@ skyldt
 faks
 glans
 utse
-casanova
 flette
 kostbar
 slutning
@@ -4939,7 +4683,6 @@ snakking
 sollys
 sveitsisk
 ufølsom
-blotte
 tut
 overmanne
 smugler
@@ -4950,14 +4693,12 @@ konstruere
 minimal
 opprømt
 plapre
-skarpskytter
 unormal
 visittkort
 urt
 begrensning
 biologi
 campingvogn
-dram
 tex
 tomhendt
 utenbys
@@ -4982,7 +4723,6 @@ telefonkiosk
 ultimat
 urovekkende
 tokt
-hater
 forutsette
 blunk
 beskyldning
@@ -5001,8 +4741,6 @@ stemor
 trylle
 underverden
 vertinne
-ydmykelse
-hiv
 grøt
 bunke
 visum
@@ -5050,11 +4788,9 @@ trimme
 dyne
 valse
 charleston
-cocktail
 driks
 klarhet
 leieboer
-løgnhals
 myr
 svigermor
 uenighet
@@ -5064,19 +4800,15 @@ farm
 kjepp
 avkom
 bakgård
-forbasket
 klarne
 kodenavn
 krydder
 modifisere
-pingle
-raring
 fontene
 vrake
 skjelv
 list
 stevne
-bondetamp
 moderat
 rockestjerne
 setebelte
@@ -5084,7 +4816,6 @@ skikkelse
 sponse
 uekte
 elde
-spidde
 grev
 demning
 diesel
@@ -5164,7 +4895,6 @@ slør
 benåde
 anslå
 feiltrinn
-gravlegge
 helhet
 kiosk
 maktesløs
@@ -5183,15 +4913,12 @@ heder
 utkast
 tette
 bedøvelse
-flyvåpen
 husvogn
 iføre
 klassifisere
-krigsfange
 legemiddel
 linse
 nyss
-orgie
 parallell
 separat
 signalisere
@@ -5205,7 +4932,6 @@ hersker
 salte
 loke
 diett
-dødsdom
 gløgg
 honorar
 judas
@@ -5245,7 +4971,6 @@ fargerik
 kartlegge
 lillefinger
 refleks
-sosiopat
 undersått
 varehus
 ørering
@@ -5269,7 +4994,6 @@ jogge
 aggresjon
 barriere
 egyptisk
-ereksjon
 henvende
 hørsel
 nødtelefon
@@ -5293,7 +5017,6 @@ blinke
 ruste
 purke
 blekksprut
-eksorsisme
 godsak
 matematikk
 mygg
@@ -5310,16 +5033,13 @@ innbruddstyv
 lass
 menneskeliv
 skammelig
-snørrunge
 uvitenhet
 forundre
 pøbel
 rasjon
 padle
 tøye
-avføring
 flyselskap
-halshugge
 omelett
 paranoia
 stuepike
@@ -5358,7 +5078,6 @@ metro
 mytteri
 nonsens
 seminar
-skuddsår
 symbolisere
 terge
 garnison
@@ -5446,7 +5165,6 @@ føye
 hakk
 tast
 putt
-brennevin
 kadett
 kirurgi
 lerret
@@ -5481,12 +5199,10 @@ doktorgrad
 innsamling
 innspilling
 lærd
-løslatelse
 middelalder
 offensiv
 stevning
 storkar
-svekling
 vibrasjon
 kork
 onde
@@ -5524,13 +5240,11 @@ ryddig
 tivoli
 omverden
 grunnlegger
-skit
 tøm
 mølle
 antikvitet
 bygging
 diskresjon
-drapsvåpen
 foreldrerett
 forvarsel
 hockey
@@ -5541,7 +5255,6 @@ klima
 legitim
 pusekatt
 påvirkning
-revolvermann
 rype
 sekser
 svigersønn
@@ -5551,12 +5264,10 @@ snøre
 følger
 beve
 administrere
-desarmere
 flyktig
 forfalskning
 hvitløk
 innfri
-machete
 regent
 regime
 relasjon
@@ -5573,7 +5284,6 @@ flor
 boulevard
 ebbe
 gresskar
-hjerneskade
 matlaging
 sjanseløs
 skamfull
@@ -5588,7 +5298,6 @@ spleise
 enighet
 forutsi
 grillfest
-kaldblodig
 overtredelse
 spekulasjon
 talsmann
@@ -5629,12 +5338,10 @@ deportere
 donor
 foredrag
 halvår
-hjerteattakk
 idrett
 konstruksjon
 nattevakt
 rabbi
-terrorisere
 ubegrenset
 viv
 grime
@@ -5646,14 +5353,12 @@ beklagelig
 belastning
 bonjour
 forvrenge
-gravstein
 humoristisk
 kjempemorsom
 manuskript
 rep
 simulere
 traktat
-traumatisk
 pott
 agn
 oppsi
@@ -5662,7 +5367,6 @@ smiger
 avgrunn
 berettige
 ektefelle
-grufull
 klinisk
 klosset
 kommisjon
@@ -5677,7 +5381,6 @@ gale
 utpost
 hacker
 nebb
-bondeknøl
 fotballkamp
 furu
 koreansk
@@ -5694,7 +5397,6 @@ usunn
 vitneboks
 beite
 testament
-dolke
 raid
 dage
 bod
@@ -5748,7 +5450,6 @@ forbund
 bom
 skrubbe
 bankran
-banning
 entusiastisk
 evolusjon
 gjenganger
@@ -5759,8 +5460,6 @@ kollidere
 protestant
 rikke
 ryktes
-sjampanje
-skyttergrav
 tekstmelding
 ugjort
 velstand
@@ -5771,7 +5470,6 @@ snekker
 villede
 bur
 avholde
-kremere
 stri
 røver
 formere
@@ -5819,7 +5517,6 @@ underverk
 revne
 slikk
 avverge
-forblø
 forkaste
 fortvilet
 frieri
@@ -5845,8 +5542,6 @@ røve
 muld
 bisarr
 brudepike
-djevelsk
-dødsdømt
 espresso
 fattern
 feminin
@@ -5861,14 +5556,12 @@ plantasje
 plastisk
 rampelys
 salig
-sovepille
 fremkalle
 detaljere
 fusjon
 dørvakt
 fotballag
 hangar
-krigshelt
 løpegutt
 personsøker
 rødtopp
@@ -5892,7 +5585,6 @@ dvale
 feilfri
 finansiering
 framgang
-hersens
 kansellere
 migrene
 reservasjon
@@ -5932,7 +5624,6 @@ dyrlege
 elite
 forlag
 forlegen
-fyllekjøring
 heldiggris
 inkompetent
 kirsebær
@@ -5950,13 +5641,9 @@ pugge
 bestride
 knipse
 avvenne
-kneppe
 avskrive
 fortvile
-bakrus
-bryllupsnatt
 empati
-fascist
 flyvertinne
 gullgruve
 guru
@@ -5995,7 +5682,6 @@ belære
 ørliten
 hårete
 forfriske
-avfyring
 bikini
 farao
 flittig
@@ -6004,7 +5690,6 @@ fruktbar
 hertuginne
 hudfarge
 joggesko
-kannibal
 kirurgisk
 kjempesøt
 kodeks
@@ -6015,7 +5700,6 @@ synkronisere
 thorn
 uvel
 hallusinere
-misbruk
 tøys
 kjele
 sukk
@@ -6025,7 +5709,6 @@ astma
 diskett
 etat
 fastland
-galge
 hektisk
 kille
 lasagne
@@ -6040,8 +5723,6 @@ utmerkelse
 villspor
 lyte
 asiat
-blodåre
-detonator
 ekstern
 fundere
 håndverk
@@ -6094,7 +5775,6 @@ ketchup
 kjetting
 kjøttpudding
 krangling
-luftangrep
 lyspære
 motarbeide
 nummerskilt
@@ -6103,8 +5783,6 @@ utbetaling
 vemmelig
 sug
 blekne
-bortføring
-dødsbra
 godkjenning
 havfrue
 image
@@ -6115,12 +5793,9 @@ kollisjon
 nordre
 overkropp
 sirup
-trakassering
 vibrere
 toms
 autentisk
-barbarisk
-blodtørstig
 bragd
 hangarskip
 hovedsakelig
@@ -6214,8 +5889,6 @@ belaste
 brunette
 buddha
 demo
-dåre
-hjernedød
 likeverdig
 lotto
 lunsjpause
@@ -6232,7 +5905,6 @@ besøksforbud
 blindvei
 drivhus
 fullbyrde
-henging
 monopol
 pascal
 plettfri
@@ -6246,8 +5918,6 @@ overlege
 skrømt
 flire
 renske
-arsenal
-avvæpne
 barberblad
 brystkasse
 dyktighet
@@ -6261,7 +5931,6 @@ kosthold
 legehjelp
 limonade
 makaroni
-nervegass
 oldefar
 omslag
 ordinær
@@ -6269,7 +5938,6 @@ prakt
 radiator
 rennestein
 sild
-skrulling
 sukkertøy
 tolkning
 toppkarakter
@@ -6287,7 +5955,6 @@ drastisk
 elektronikk
 fremskynde
 gjenværende
-kadaver
 kapitulere
 kjepphøy
 lesing
@@ -6366,7 +6033,6 @@ flom
 dykk
 humpe
 arbeidsledig
-bombefly
 byggeplass
 dialekt
 hedensk
@@ -6411,14 +6077,11 @@ kommode
 lotus
 overgivelse
 presisjon
-rasisme
 ritt
 spionasje
 sværing
 tomhet
-urinprøve
 hovne
-oppkast
 arkivere
 småprate
 benådning
@@ -6427,9 +6090,7 @@ forsove
 forutsetning
 kalori
 kraftverk
-kulehull
 leiebil
-leukemi
 ordbok
 overlykkelig
 utarbeide
@@ -6440,7 +6101,6 @@ uviss
 prognose
 formode
 bifalle
-denge
 prototyp
 motbevise
 forkynne
@@ -6457,19 +6117,14 @@ forsiktighet
 fortsettelse
 franc
 følgesvenn
-hodeskade
-krigsherre
 lydig
 middagstid
-minefelt
 misunnelse
 monument
-neseblod
 samtaleemne
 shopping
 skribent
 svigerinne
-terrorangrep
 tilbakefall
 uautorisert
 uberegnelig
@@ -6486,12 +6141,10 @@ comeback
 diakon
 disippel
 ferje
-hjertestans
 jackpot
 kyssing
 langsiktig
 matematisk
-mordvåpen
 naturtalent
 regina
 skraphaug
@@ -6514,9 +6167,6 @@ dirigere
 eggerøre
 fornemmelse
 gynge
-herskerinne
-hvitvin
-kastrere
 kodeord
 livsverk
 overordnet
@@ -6543,9 +6193,7 @@ sees
 apne
 audiens
 demonstrant
-dildo
 enstemmig
-fjott
 galen
 gullfisk
 horde
@@ -6566,7 +6214,6 @@ variabel
 fortrenge
 hvitvaske
 teipe
-skalp
 statuere
 trappe
 sutte
@@ -6611,7 +6258,6 @@ haus
 hårstrå
 justering
 kløne
-krigføring
 oppsikt
 regulere
 skalpell
@@ -6622,7 +6268,6 @@ vedrøre
 vestre
 blund
 kappløpe
-knert
 forum
 flate
 regle
@@ -6634,7 +6279,6 @@ ananas
 autopilot
 avbestille
 busemann
-dopapir
 feltmarskalk
 fleksibel
 gjennomgang
@@ -6653,13 +6297,11 @@ gips
 modne
 forestå
 hiss
-bortgang
 tove
 støvsuge
 slit
 berserk
 bitterhet
-frekkhet
 halvbror
 karamell
 konsultere
@@ -6674,13 +6316,11 @@ skamløs
 solkrem
 tilføre
 ubestemt
-ufin
 yndig
 avgift
 handikapp
 imøtekomme
 nynne
-bookmaker
 campus
 dekkhistorie
 disposisjon
@@ -6695,8 +6335,6 @@ mumie
 nordside
 relikvie
 renhet
-skytebane
-skyteepisode
 sørside
 treer
 utlevering
@@ -6717,9 +6355,7 @@ brennstoff
 destroyer
 dvele
 døyt
-fornedre
 hanskes
-jagerfly
 kalkulere
 karaoke
 koffeinfri
@@ -6729,7 +6365,6 @@ okkupasjon
 repetere
 riking
 salme
-stridshode
 teleskop
 trine
 tryllekunst
@@ -6776,7 +6411,6 @@ dukat
 dyrisk
 husdyr
 håndhilse
-krigssone
 kronisk
 krykke
 løping
@@ -6802,7 +6436,6 @@ twist
 godte
 pant
 anarki
-askebeger
 banal
 byråkrati
 desperasjon
@@ -6826,7 +6459,6 @@ skriver
 kvote
 snev
 eter
-amputere
 andreplass
 bibelsk
 forsoning
@@ -6834,9 +6466,7 @@ fullmektig
 føflekk
 gamleby
 gransking
-hjemmebrent
 integrere
-intimitet
 kjemiker
 kontonummer
 marsboer
@@ -6854,7 +6484,6 @@ vielse
 utspille
 betinge
 stunt
-skalpere
 mutt
 fragment
 bekken
@@ -6863,7 +6492,6 @@ bordbønn
 botemiddel
 broderskap
 elektriker
-gravplass
 gårdsplass
 implantat
 islam
@@ -6899,7 +6527,6 @@ forfølgelse
 formane
 gullmynt
 herredømme
-håndgranat
 immigrant
 indiansk
 israeler
@@ -6908,7 +6535,6 @@ levetid
 lokalsamfunn
 nummen
 pasning
-pils
 relatere
 spartaner
 utforme
@@ -6949,7 +6575,6 @@ skrap
 speide
 pantsette
 fiksere
-flørt
 tredoble
 finte
 skvette
@@ -6979,7 +6604,6 @@ rusle
 signora
 søkelys
 tomannshånd
-uanstendig
 ubeskyttet
 loop
 kurer
@@ -6994,15 +6618,12 @@ pir
 forbigå
 røst
 avkastning
-biopsi
 brøkdel
 desertere
 destruktiv
 drivkraft
 fortrolighet
 givende
-grotesk
-gynekolog
 hektar
 historiker
 håndflate
@@ -7015,7 +6636,6 @@ provisjon
 romstasjon
 rulleskøyte
 sandal
-senil
 skytsengel
 solsystem
 tidsplan
@@ -7079,8 +6699,6 @@ punktlig
 rekkverk
 rollespill
 smakløs
-toalettpapir
-traumatisere
 ugjerning
 ukentlig
 underlegen
@@ -7121,7 +6739,6 @@ sporløs
 tai
 tilbakekomst
 ufødt
-unnfange
 gape
 utstoppe
 jubel
@@ -7178,7 +6795,6 @@ pupill
 radiostasjon
 reir
 rift
-skjøge
 slemming
 spot
 styremedlem
@@ -7190,7 +6806,6 @@ uetisk
 uteksaminere
 utskyting
 velferd
-våpenhandel
 vikle
 kime
 forrædersk
@@ -7207,7 +6822,6 @@ brannalarm
 bølgelengde
 enebarn
 gatt
-halvblods
 husholdning
 kanel
 klynge
@@ -7231,8 +6845,6 @@ beleire
 sprut
 bel
 skaft
-antaste
-bajonett
 beslag
 bryllupsgave
 brødskive
@@ -7250,12 +6862,10 @@ lotteri
 nedskjæring
 oppskyting
 ridetur
-schizofren
 steinbrudd
 subtil
 sympatisk
 terskel
-tiltalepunkt
 uberørt
 uforståelig
 unggutt
@@ -7265,7 +6875,6 @@ gørr
 pioner
 bedre
 sige
-skjende
 gærne
 hump
 sig
@@ -7285,7 +6894,6 @@ heltemodig
 huseier
 kameramann
 kriterium
-kvelning
 landevei
 lydløs
 medfødt
@@ -7339,14 +6947,11 @@ karat
 ondsinnet
 lenk
 snurr
-anus
 avbrytelse
-brutalitet
 byrådsmedlem
 cubansk
 hybrid
 kjød
-landmine
 livshistorie
 lynne
 lystre
@@ -7372,11 +6977,9 @@ coyote
 distribuere
 dumdristig
 episk
-folkemord
 forsete
 foxtrot
 freidig
-halvliter
 kokebok
 kokong
 kongo
@@ -7394,8 +6997,6 @@ rådmann
 salsa
 tanntråd
 urban
-utryddelse
-utskudd
 visjonær
 øving
 smyge
@@ -7410,8 +7011,6 @@ gnom
 buk
 arkeolog
 baktanke
-cellegift
-fangeleir
 gymsal
 gåen
 hovedinngang
@@ -7426,7 +7025,6 @@ parat
 pungrotte
 rengjøring
 sistemann
-tjukkas
 tristhet
 vrenge
 ytelse
@@ -7437,7 +7035,6 @@ tilsette
 mein
 flesk
 mugg
-massakrere
 avstenge
 tilbakekalle
 plyndrer
@@ -7473,7 +7070,6 @@ aksept
 zoome
 kassere
 puff
-blodpropp
 brokkoli
 deltid
 direktiv
@@ -7486,14 +7082,11 @@ fredløs
 fritere
 førstehjelp
 gunst
-massemorder
 meditasjon
 molekyl
-motangrep
 pratsom
 rabies
 renovere
-schizofreni
 skrekkslagen
 splint
 sylteagurk
@@ -7531,7 +7124,6 @@ skjødesløs
 spaning
 statist
 strutte
-suicidal
 tannkrem
 teddybjørn
 tonnevis
@@ -7594,7 +7186,6 @@ smakfull
 støtfanger
 tankeløs
 tilskudd
-tuberkulose
 utslått
 veltrent
 vennskapelig
@@ -7614,13 +7205,9 @@ sirkle
 aktelse
 avlevere
 bekomme
-bipolar
-brannskade
 croissant
 dametoalett
-elskov
 fadder
-feighet
 forflytning
 fyrtårn
 grenseløs
@@ -7647,7 +7234,6 @@ søppelsekk
 tirre
 voodoo
 ærverdig
-forspill
 driver
 skvære
 fnise
@@ -7656,7 +7242,6 @@ hyene
 alenemor
 asp
 blackout
-blodspor
 busstasjon
 flygning
 forenkle
@@ -7690,7 +7275,6 @@ bowl
 bryting
 byråkrat
 destruere
-ekling
 ekstremist
 forkorte
 forurolige
@@ -7726,14 +7310,11 @@ trippe
 dugg
 pyset
 overlegg
-likvidere
 klisse
 attraksjon
 badstue
 banjo
-demonisk
 diktatur
-dødsattest
 ekspandere
 elskelig
 feminist
@@ -7752,7 +7333,6 @@ luftforsvar
 lyserød
 makeløs
 mammut
-manndom
 miserabel
 nevrologisk
 næringsliv
@@ -7766,7 +7346,6 @@ sebra
 skreddersy
 sobel
 sovesal
-sprengning
 systematisk
 søppelbøtte
 tek
@@ -7776,7 +7355,6 @@ fabrikkere
 krakk
 selen
 prikke
-plaffe
 trygd
 leste
 avskjedsgave
@@ -7796,16 +7374,13 @@ nattkjole
 omhu
 omplassere
 optimisme
-overvektig
 saltvann
 sjiraff
 sommerleir
 strømpebukse
 synging
 titalls
-transvestitt
 ventilasjon
-våpensystem
 æresgjest
 søtsak
 anger
@@ -7813,7 +7388,6 @@ reklamere
 rusk
 måler
 intrige
-kjærtegne
 kalk
 adgangskort
 antistoff
@@ -7830,10 +7404,8 @@ ikon
 insinuere
 irritabel
 kjempeflott
-legning
 lester
 likestilling
-magnum
 notatbok
 notisbok
 patriotisk
@@ -7842,11 +7414,9 @@ revir
 riksvei
 rødjakke
 skattejakt
-skuddlinje
 skunk
 spann
 tankbil
-tumor
 venstrehendt
 dirk
 mikroskop
@@ -7874,29 +7444,23 @@ eplepai
 fuktighet
 førsteside
 guvernante
-hepatitt
 hestekraft
-håndvåpen
 høytidelig
 irakisk
 julekort
 kenguru
 kommunisme
-kryssild
 lettlurt
 livnære
-lsd
 næringskjede
 olivenolje
 overfylle
 overliste
 progressiv
-psykose
 serbisk
 sjetong
 småunge
 trojansk
-tåregass
 ubegripelig
 venterom
 viktigper
@@ -7944,7 +7508,6 @@ pytt
 reprise
 roping
 sangerinne
-sjansespill
 stereo
 svigerdatter
 thai
@@ -7968,7 +7531,6 @@ plog
 stampe
 drømmer
 klenge
-misbruker
 ballerina
 barnevogn
 befolke
@@ -7984,10 +7546,8 @@ humbug
 kabinett
 kamuflere
 klistremerke
-krypskytter
 landstryker
 marskalk
-maskinpistol
 matros
 mineralvann
 overbeskytte
@@ -8023,15 +7583,10 @@ badebukse
 biljakt
 cherokee
 dent
-dumskalle
-dødsleie
 fiendtlighet
 fyldig
 genesis
-halshogge
-hengning
 historiebok
-hjernesvulst
 håndlanger
 kasjott
 kjedsomhet
@@ -8059,7 +7614,6 @@ skriftemål
 snømann
 spiselig
 sprade
-squaw
 sukkerbit
 sønderknust
 toppmøte
@@ -8091,21 +7645,17 @@ helskinnet
 heltemot
 hårfarge
 jockey
-kinky
 kjøpslå
 korrumpere
-lynsje
 løpeseddel
 merkverdig
 morsdag
-muskett
 nattbord
 oppfordring
 palestiner
 pariserhjul
 pegasus
 plankton
-prostata
 prærie
 slåsskjempe
 squash
@@ -8128,9 +7678,7 @@ friske
 ramp
 jett
 klaff
-behå
 besøkstid
-bombemann
 drops
 ense
 ergerlig
@@ -8139,7 +7687,6 @@ forsømmelse
 henrive
 ingefærøl
 krenkelse
-krigstid
 kryptering
 marinekorps
 maskot
@@ -8196,11 +7743,8 @@ eleganse
 filming
 fremlegge
 førstevalg
-gravlund
-gravsted
 gre
 gullgraver
-kolera
 konduktør
 kortvarig
 landsmøte
@@ -8210,13 +7754,11 @@ ordspill
 pokal
 pysj
 påfugl
-sensuell
 sjakal
 tarvelig
 tastatur
 toppform
 uavbrutt
-uhelbredelig
 umerket
 underslag
 utvidelse
@@ -8232,27 +7774,19 @@ auto
 avlukke
 berøve
 bevilling
-blodsuger
 diabetiker
 drikkevann
-fangevokter
-flammekaster
 forbrenning
-forgripe
 forgå
-harem
 heslig
 hjemmelekse
 hjemvei
 hjerterytme
 implisere
-invalid
 julefest
 keisersnitt
 læremester
-minnetale
 mørklegge
-obdusere
 opptog
 plantegning
 prefekt
@@ -8264,13 +7798,11 @@ sitting
 solbrent
 spiral
 surfing
-tomsing
 tyvegods
 uttørket
 hulke
 sippe
 besvær
-snørr
 forbruker
 bole
 beskytter
@@ -8278,7 +7810,6 @@ innviklet
 ætt
 mak
 arbeidsrom
-avvenning
 bikube
 blasfemi
 brannstasjon
@@ -8297,13 +7828,11 @@ kval
 lammelse
 lobbyist
 luftegård
-lupus
 lønnsøkning
 målstrek
 nedgang
 nobelpris
 pledd
-rulett
 snedig
 spisesal
 sportsbil
@@ -8317,7 +7846,6 @@ onn
 dis
 smekke
 klaske
-kneble
 filtrere
 nippe
 kultivere
@@ -8327,13 +7855,11 @@ alarmsystem
 antikrist
 armheving
 assosiere
-beføle
 besluttsom
 bilvask
 blokade
 dynamisk
 hagearbeid
-hevngjerrig
 hub
 humle
 kaktus
@@ -8343,7 +7869,6 @@ mach
 mari
 meteoritt
 middelklasse
-mordsak
 mystikk
 nattverd
 nier
@@ -8353,7 +7878,6 @@ resirkulere
 sesam
 skolegutt
 skyhøy
-syfilis
 toto
 unyttig
 utilpass
@@ -8372,7 +7896,6 @@ import
 brodd
 adjutant
 barnebok
-blodflekk
 bokholder
 deleier
 dysse
@@ -8390,7 +7913,6 @@ knoke
 kobra
 magnetfelt
 marsvin
-mobbing
 nabohus
 nominasjon
 plastikk
@@ -8398,7 +7920,6 @@ scoop
 sentralbord
 sirkulere
 skoleavis
-skyts
 sosialist
 spilleregel
 spinat
@@ -8407,7 +7928,6 @@ testosteron
 tilholdssted
 triade
 tvillingbror
-utløsning
 utruste
 vievann
 zulu
@@ -8423,8 +7943,6 @@ nyanse
 markedsføre
 adressere
 abstrakt
-anal
-arisk
 bestemmelse
 brennemerke
 dekorasjon
@@ -8446,7 +7964,6 @@ høytstående
 igle
 keiserlig
 lektor
-luftvåpen
 nedstigning
 nøtteskall
 omsetning
@@ -8458,7 +7975,6 @@ pulsåre
 sjenerøsitet
 skanse
 skyskraper
-soning
 spøkefugl
 stagge
 toppfart
@@ -8480,7 +7996,6 @@ bimbo
 blokkering
 blåveis
 bokklubb
-bomberom
 deodorant
 derby
 duett
@@ -8496,7 +8011,6 @@ ildkraft
 kinaputt
 konstatere
 kotelett
-krigsveteran
 lakris
 lamslå
 majestetisk
@@ -8507,10 +8021,8 @@ skolestyre
 skrå
 svein
 tentakel
-toppløs
 tulipan
 turbin
-vendetta
 videreføre
 nikk
 fekte
@@ -8541,7 +8053,6 @@ enkemann
 fiktiv
 filial
 høyskole
-impotent
 kalifat
 ketsjup
 klokketårn
@@ -8549,7 +8060,6 @@ lasteskip
 lettjent
 lokomotiv
 lunefull
-lungekreft
 lurendreier
 macho
 medgjørlig
@@ -8568,11 +8078,9 @@ sigge
 skolegård
 stasjonsvogn
 steinhard
-suging
 sykesøster
 syklist
 toyota
-tyfus
 vannflaske
 ømtålig
 øyeeple
@@ -8592,8 +8100,6 @@ begavelse
 breddegrad
 cicero
 erkeengel
-flystyrt
-flørting
 foreldremøte
 forferde
 godtgjøre
@@ -8645,20 +8151,16 @@ fingere
 tamp
 poppe
 telegrafere
-omskjære
 dekode
 forvri
 aning
 bestselger
 blindgate
 bordeaux
-brannsår
-drukning
 drøss
 elling
 epoke
 flush
-flyangrep
 fredagskveld
 giftemål
 godtfolk
@@ -8669,7 +8171,6 @@ ideologi
 inneha
 inngripen
 innvielse
-jomfrudom
 kampsport
 kapitalisme
 komponere
@@ -8677,13 +8178,10 @@ konversasjon
 margin
 matematiker
 motstridende
-napalm
 overtakelse
 racerbil
 reservedel
 respektfull
-skjede
-slagskip
 trommis
 ubrukt
 ufrivillig
@@ -8707,12 +8205,10 @@ steine
 detaljert
 miks
 malm
-rus
 snobbe
 vegan
 sprelle
 amor
-brystkreft
 dirigent
 domino
 eierskap
@@ -8725,7 +8221,6 @@ gudløs
 herskap
 kammerat
 kondolanse
-livløs
 marmor
 medgi
 mimre
@@ -8734,7 +8229,6 @@ periskop
 pitbull
 plugg
 protese
-rusfri
 rålekker
 seksåring
 selvfølelse
@@ -8756,7 +8250,6 @@ samler
 lens
 galla
 smuldre
-gambler
 aktør
 ansvarsfull
 bilbelte
@@ -8769,7 +8262,6 @@ flying
 flyvning
 følelsesløs
 gamma
-gigolo
 gjeldsbrev
 kali
 kanarifugl
@@ -8779,13 +8271,11 @@ kokos
 kompatibel
 kulepenn
 livredder
-livstidsdom
 lovgivning
 luksuriøs
 lyskaster
 lyssky
 lønnspålegg
-massemord
 mindretall
 myndig
 nedslag
@@ -8839,14 +8329,12 @@ horoskop
 hovedfag
 hovedrett
 hvisking
-infarkt
 inhalator
 kjegle
 konteiner
 kriminalsjef
 landområde
 landsens
-livstruende
 markering
 moped
 navlestreng
@@ -8884,11 +8372,9 @@ skuff
 dressere
 barberer
 røske
-abortere
 triumfere
 adferd
 akademiker
-atomkrig
 baderom
 banebrytende
 dai
@@ -8899,9 +8385,6 @@ finnerlønn
 formilde
 forskrekke
 framskynde
-gasskammer
-gerilja
-gump
 hybel
 hysteri
 imitasjon
@@ -8935,12 +8418,10 @@ surmule
 texaner
 tidløs
 travers
-usling
 knall
 krøll
 trigge
 designer
-hån
 klin
 fete
 fikle
@@ -8981,8 +8462,6 @@ påkrevd
 redaksjon
 riviera
 sensasjon
-sidesprang
-sinnssvak
 sparre
 stappfull
 stridsøks
@@ -8994,7 +8473,6 @@ tånegl
 uforutsett
 uhyrlig
 utbre
-utslettelse
 vilkårlig
 stim
 krake
@@ -9002,22 +8480,18 @@ sogn
 proporsjon
 rable
 papp
-fjerte
 fakse
 forbeholde
 web
 desorientere
 stifter
 stokke
-urinere
 harke
 geir
 acre
 akselerasjon
 bevilge
 boring
-byll
-droneangrep
 dyrebutikk
 edelsten
 ekspedere
@@ -9027,9 +8501,7 @@ falme
 fordampe
 forsake
 fortrinn
-fotlenke
 fremgangsrik
-gassmaske
 gjenerobre
 gråsone
 helligdom
@@ -9079,8 +8551,6 @@ tredobbel
 håndlag
 akuttmottak
 apport
-automatvåpen
-avhørsrom
 badekåpe
 bling
 dansetime
@@ -9089,11 +8559,9 @@ dissekere
 diverse
 drømmeprins
 dukkert
-dødelighet
 eksport
 feiltolke
 flamingo
-flatlus
 fnugg
 forsøkskanin
 fottrinn
@@ -9109,17 +8577,14 @@ kvakksalver
 lagspiller
 lettskremt
 ljå
-lyddemper
 magesår
 mangelfull
 mosebok
-nachspiel
 oppholdssted
 perimeter
 pudder
 refreng
 rettsvesen
-rødhud
 selvtilfreds
 shop
 skomaker
@@ -9141,16 +8606,13 @@ sot
 uren
 bluss
 peile
-fjert
 oppbringe
 forråd
 sverme
 forbryte
 doven
 nat
-abstinens
 anslag
-arbeidsleir
 aristokrat
 ballade
 barberkniv
@@ -9164,12 +8626,10 @@ dart
 dressing
 dørhåndtak
 ekskursjon
-eksorsist
 endevende
 ensidig
 fartsgrense
 felttog
-fengsling
 finesse
 fisking
 foraktelig
@@ -9183,14 +8643,11 @@ himmelrike
 hollandsk
 honda
 hverdagslig
-klitoris
-koldbrann
 kontaktlinse
 kristendom
 legalisere
 lisse
 nellik
-nærkamp
 oasis
 oppnevne
 ordvalg
@@ -9219,7 +8676,6 @@ sjuske
 framkalle
 kil
 forville
-mobber
 distansere
 henger
 plett
@@ -9228,7 +8684,6 @@ gard
 knekt
 ampulle
 anonymitet
-avrusning
 barnebidrag
 blikkboks
 blodkar
@@ -9251,12 +8706,10 @@ innebygd
 islamsk
 kapring
 kjøttstykke
-konkubine
 koreaner
 kroppsspråk
 legat
 lommetyv
-mordforsøk
 måfå
 nattlig
 nestor
@@ -9264,7 +8717,6 @@ optisk
 påtvinge
 ransaking
 riksadvokat
-rundjule
 rykning
 røverkjøp
 sinnssykehus
@@ -9289,7 +8741,6 @@ skjøtte
 medisinere
 kvare
 oppveie
-pryle
 punk
 tenker
 bakende
@@ -9297,15 +8748,11 @@ skann
 skride
 armbåndsur
 bakvendt
-bazooka
 blåøyd
 bursdagsbarn
-ekstase
 fasttelefon
 flyging
-forgiftning
 fortred
-halvdød
 halvfull
 håndtering
 instans
@@ -9323,7 +8770,6 @@ målrettet
 oldemor
 oppslag
 pasifist
-prevensjon
 rem
 retorikk
 sedan
@@ -9345,9 +8791,7 @@ understell
 uortodoks
 upopulær
 vedtak
-vinflaske
 vågal
-gjennombore
 snop
 supe
 skjenk
@@ -9370,7 +8814,6 @@ forlegger
 aktivisere
 anskaffe
 anvisning
-bakfull
 bildør
 billys
 bitemerke
@@ -9378,7 +8821,6 @@ blottlegge
 brensel
 byste
 dobbeltagent
-dødsannonse
 egoisme
 faglig
 fettet
@@ -9426,15 +8868,12 @@ loff
 snylte
 aber
 albino
-anholdelse
 avbrudd
-batong
 bavian
 belysning
 bero
 betraktelig
 bidragsyter
-bombekaster
 bungalow
 dynamikk
 dørmatte
@@ -9443,7 +8882,6 @@ faresone
 forheng
 forhøye
 fundamental
-fyllesyk
 gavekort
 hundse
 hårspray
@@ -9452,14 +8890,12 @@ kommunistisk
 leietaker
 mastergrad
 matbutikk
-møydom
 nemesis
 opptaker
 padre
 reprodusere
 samkvem
 slure
-sovetablett
 spydig
 talentløs
 telttur
@@ -9477,7 +8913,6 @@ velfortjent
 velvillig
 hunde
 traske
-bombardere
 stinn
 tungvekt
 slesk
@@ -9496,18 +8931,13 @@ avbilde
 bajas
 bensintank
 blaut
-bombeangrep
 brenning
 dannelse
 datasystem
-detonasjon
-eggløsning
 essensiell
-feiting
 fluktforsøk
 forkant
 fortreffelig
-forulempe
 geolog
 gjenreise
 glinse
@@ -9558,7 +8988,6 @@ ukas
 umåtelig
 ustyrlig
 utfylle
-grisebanke
 ruge
 snerpe
 tredel
@@ -9574,7 +9003,6 @@ lunsje
 forløse
 sote
 albansk
-alkis
 anmerkning
 baseballkamp
 belgier
@@ -9584,8 +9012,6 @@ blodomløp
 brunfarge
 dashbord
 dimple
-dødssyk
-eggstokk
 elfenben
 elveleie
 enarmet
@@ -9616,11 +9042,9 @@ mållinje
 omløp
 omtåket
 overlevering
-parre
 pinnsvin
 plageånd
 portvakt
-prosjektil
 pusting
 påbud
 reisebyrå
@@ -9642,24 +9066,20 @@ vietnamesisk
 frifinne
 hopper
 karavane
-knark
 rens
 snelle
 kjenner
 taksere
-pusher
 bene
 fukte
 saga
 flyt
 anføre
 abc
-arsenikk
 besegle
 bilskilt
 biltyv
 brødsmule
-cyanid
 dechiffrere
 dekryptere
 djinn
@@ -9670,21 +9090,16 @@ formodentlig
 gasslekkasje
 gemakk
 glove
-heterofil
 hvalross
 høreapparat
 inhalere
 kantre
 klissvåt
-kloroform
 kontekst
-latrine
 lekkerbisken
 løype
 mahdi
-morbid
 nav
-nekrolog
 nordlys
 omformulere
 omløpsbane
@@ -9699,7 +9114,6 @@ sjaman
 sløseri
 stallgutt
 sveitser
-sølibat
 talisman
 utkjørt
 utspørring
@@ -9716,7 +9130,6 @@ føler
 erobrer
 trive
 bleik
-dranker
 umake
 grøsse
 plaster
@@ -9726,7 +9139,6 @@ spreng
 snerre
 hes
 klask
-mørbanke
 kausjonere
 frakt
 knabbe
@@ -9737,13 +9149,10 @@ abbed
 aspirant
 australier
 beholdning
-bilbombe
 blekemiddel
 bondegutt
 bråkjekk
-dego
 diva
-dumrian
 dårskap
 feromon
 fiol
@@ -9752,7 +9161,6 @@ fordreie
 fotoalbum
 frisbee
 gjenvalg
-gravkammer
 gullunge
 gåtur
 havre
@@ -9770,7 +9178,6 @@ kapitulasjon
 kimære
 kneskål
 lapskaus
-likvake
 milepæl
 minstelønn
 navneskilt
@@ -9784,7 +9191,6 @@ sensasjonell
 skinnhellig
 skrubbsår
 skøyerstrek
-spillegjeld
 spiskammer
 suspekt
 tidssone
@@ -9803,7 +9209,6 @@ utleier
 kverne
 kjøl
 plank
-stoffmisbruk
 fakte
 jekk
 orient
@@ -9814,26 +9219,18 @@ applaudere
 armener
 barndomsvenn
 blodcelle
-blodtap
 chateau
 chic
-demens
-dødfødt
 eikenøtt
-epilepsi
 etterskudd
 filmselskap
 filmskaper
 fiskestang
 foreligge
 formynder
-forråtnelse
-forstoppelse
 fotsoldat
 fyrst
 følsomhet
-hemoroide
-hjerteanfall
 horisontal
 hovedmål
 innløse
@@ -9841,7 +9238,6 @@ inntak
 inventar
 isbil
 jypling
-kjøttsår
 konsoll
 kontantkort
 kratt
@@ -9856,7 +9252,6 @@ momentan
 motorstopp
 målområde
 offline
-olding
 oppsummering
 pakistaner
 partileder
@@ -9889,7 +9284,6 @@ het
 bunk
 hyklersk
 innskrenke
-utpresser
 anekdote
 asparges
 baklomme
@@ -9902,7 +9296,6 @@ båthus
 catering
 dekknavn
 duo
-elektrosjokk
 fanklubb
 frodig
 funky
@@ -9910,7 +9303,6 @@ gavmildhet
 gongong
 gylden
 helseløs
-hjertesykdom
 hydrogen
 innrette
 kaffemaskin
@@ -9922,10 +9314,8 @@ legekontor
 leksikon
 lystgass
 lønnsslipp
-makaber
 medfølende
 middagsbord
-mjød
 målestokk
 nasjonalsang
 nattergal
@@ -9987,7 +9377,6 @@ turner
 vinsj
 gresse
 annenrangs
-atomangrep
 bakdel
 brennbar
 bronse
@@ -10006,7 +9395,6 @@ forlegning
 forskanse
 genetikk
 hermetikk
-hjertefeil
 hovedvitne
 hyppig
 immunsystem
@@ -10020,7 +9408,6 @@ katalysator
 kattemat
 kiropraktor
 klaging
-krepere
 lynrask
 massør
 matrise
@@ -10039,8 +9426,6 @@ radiosender
 regelverk
 sabotør
 selvkontroll
-sinnssykdom
-skyteskive
 smaksprøve
 småfisk
 starr
@@ -10056,7 +9441,6 @@ uforsvarlig
 uregjerlig
 utgivelse
 uvøren
-vinkjeller
 visekonge
 vogge
 østerriksk
@@ -10078,12 +9462,9 @@ adle
 fjong
 knaske
 ammoniakk
-blekansikt
 blodsbror
-bombesikker
 canadier
 deksel
-drukkenbolt
 egoist
 erindring
 erkefiende
@@ -10092,11 +9473,9 @@ fordelaktig
 fortie
 gardist
 geledd
-glidemiddel
 grammatikk
 grunnmur
 hedde
-hestemøkk
 hjemmebesøk
 hjemreise
 høystbydende
@@ -10110,7 +9489,6 @@ keltisk
 klokskap
 kommandopost
 kopimaskin
-kryssforhøre
 lavendel
 ledtog
 lempe
@@ -10140,9 +9518,7 @@ suksessrik
 underskudd
 valglokale
 vedkjenne
-våpenbror
 campe
-hevner
 støpe
 skill
 kakse
@@ -10156,7 +9532,6 @@ kunsthandler
 utsende
 tilkall
 tran
-kateter
 tass
 gjøn
 algebra
@@ -10182,7 +9557,6 @@ hekseri
 hjernebark
 høneblund
 innredning
-klimaks
 kolibri
 kopling
 kosedyr
@@ -10199,20 +9573,17 @@ overløper
 overveielse
 potetsalat
 prøvetur
-pyroman
 ravine
 regnfrakk
 reparatør
 reptil
 revidere
 ringeklokke
-rusmiddel
 ryggmarg
 sensurere
 sidestykke
 siriss
 sjørøveri
-skjørtejeger
 sparekonto
 stakkarslig
 stikkord
@@ -10249,10 +9620,7 @@ atletisk
 avgangselev
 boksekamp
 bøling
-chardonnay
 deltakelse
-dobbeltdrap
-dobbeltmord
 dominans
 dåse
 emblem
@@ -10278,7 +9646,6 @@ hiphop
 holdeplass
 hovmodig
 hydraulikk
-ildgivning
 innmat
 jukeboks
 kontinuum
@@ -10292,7 +9659,6 @@ moms
 møteplass
 nan
 nedtrykt
-overgriper
 parameter
 racing
 rosenkrans
@@ -10335,18 +9701,14 @@ gravere
 sjarme
 kaprer
 balsam
-snus
-slavehandel
 komite
 tagge
 aubergine
 bilag
 billedlig
 brifing
-bryggeri
 debutere
 dukketeater
-dødsfelle
 elektrode
 forskyve
 fortryllelse
@@ -10365,7 +9727,6 @@ klengenavn
 krom
 kroppslig
 kunstskole
-lort
 lykkejeger
 løshund
 meteorolog
@@ -10402,19 +9763,16 @@ volleyball
 betegne
 fender
 dufte
-klyse
 smisk
 mjau
 konversere
 etterkomme
 ris
-sjofel
 kreps
 forlokke
 gren
 gløtt
 albaner
-alkoholfri
 bankfolk
 barnløs
 boliglån
@@ -10422,8 +9780,6 @@ bondejente
 byfolk
 denslags
 dias
-dysenteri
-dødssynd
 fantasifull
 flodbølge
 formening
@@ -10441,11 +9797,8 @@ høyrøstet
 innføring
 jakkelomme
 keivhendt
-klamydia
 knott
 konfekt
-krapyl
-kroppsvæske
 lagerhus
 leirskole
 loddrett
@@ -10463,14 +9816,10 @@ obs
 omslutte
 oppstigning
 overlegenhet
-patolog
-pinebenk
-portvin
 relevans
 rivalisering
 roastbiff
 skogvokter
-skuddhold
 sladrehank
 snipp
 spekkhogger
@@ -10525,7 +9874,6 @@ geometri
 golfklubb
 grensesnitt
 griseri
-hjernemasse
 hoppeslott
 høyreside
 kjortel
@@ -10540,7 +9888,6 @@ linnea
 livline
 lynnedslag
 låtskriver
-miltbrann
 nasjonaldag
 nasjonalpark
 navigasjon
@@ -10603,11 +9950,9 @@ fait
 chat
 abonnent
 anbud
-angstanfall
 avsats
 avspore
 balje
-beskytning
 beslektet
 betegnelse
 bieffekt
@@ -10625,7 +9970,6 @@ fotografisk
 fremdrift
 glasskår
 glemsel
-granatkaster
 grasiøs
 gråting
 gymlærer
@@ -10638,14 +9982,12 @@ intensiv
 intervensjon
 irettesette
 irritasjon
-kanyle
 kretskort
 kubaner
 lanterne
 legal
 livsvarig
 lønningsdag
-løsaktig
 marihøne
 millennium
 nasking
@@ -10679,10 +10021,8 @@ triangulere
 trommehinne
 trøffel
 tsjekkisk
-tvangstrøye
 ugagn
 underbygge
-usømmelig
 utdrag
 utøy
 vanntank
@@ -10724,9 +10064,7 @@ førsteutgave
 glamour
 godartet
 harelabb
-hatefull
 henting
-holocaust
 huleboer
 innkjørsel
 iraner
@@ -10745,7 +10083,6 @@ nenne
 nesevis
 nirvana
 obskur
-ondartet
 ordstyrer
 overall
 pavelig
@@ -10755,7 +10092,6 @@ projeksjon
 reising
 sarkofag
 silo
-slakting
 slankekur
 slåbrok
 sonisk
@@ -10775,7 +10111,6 @@ utregning
 vanntårn
 villskap
 vulkansk
-ølboks
 duk
 malte
 flygende
@@ -10798,13 +10133,9 @@ blindspor
 bussbillett
 cheddar
 dynge
-dødsbo
-dødstrussel
 egenrådig
 enigma
-eros
 eventyrland
-evnukk
 fiolett
 gavebutikk
 giftstoff
@@ -10815,7 +10146,6 @@ grusvei
 gullklokke
 gutteklubb
 handleliste
-hatsk
 inflasjon
 jakthytte
 jobbing
@@ -10844,17 +10174,13 @@ overivrig
 partisan
 pianotime
 prestisje
-psykopatisk
-påkjørsel
 røkelse
 saldo
 sjokkbølge
 solidarisk
-sovemiddel
 strateg
 strykejern
 strømregning
-sugemerke
 surrogatmor
 symaskin
 sørpe
@@ -10888,8 +10214,6 @@ makk
 kritt
 afghaner
 marinere
-snaps
-alzheimer
 anneks
 arktisk
 avbud
@@ -10957,10 +10281,8 @@ sendetid
 signering
 sjakkmatt
 skrothaug
-slaktehus
 sommerdag
 spartansk
-spontanabort
 steward
 stoppested
 susp
@@ -10969,11 +10291,9 @@ tannhjul
 tekopp
 togbillett
 tory
-ulykkessted
 uregistrert
 utlyse
 utrent
-vanedannende
 venstreside
 yndlingssted
 zoologisk
@@ -11002,7 +10322,6 @@ barnesykehus
 barneværelse
 bevilgning
 bortgjemt
-dialyse
 edelstein
 faderlig
 fantasy
@@ -11034,7 +10353,6 @@ litium
 maisåker
 meddelelse
 metodisk
-monogam
 målbevisst
 negativitet
 nødlanding
@@ -11050,7 +10368,6 @@ saksofon
 sesjon
 sjasmin
 sjokoladebit
-skuddskade
 småkryp
 sommerjobb
 sosialistisk
@@ -11070,15 +10387,12 @@ vokal
 ønskeliste
 substantiv
 ilder
-fyllekjøre
-hevnlyst
 kjemme
 hyll
 daske
 fråde
 pryde
 nerdet
-skrullet
 bestikk
 sider
 vide
@@ -11102,14 +10416,12 @@ bedømmelse
 bryllupsfest
 byggefirma
 dominikaner
-dødscelle
 emigrere
 essay
 eventyrlig
 familieliv
 fastspent
 filantrop
-flykrasj
 forankre
 fortegnelse
 grøsser
@@ -11122,7 +10434,6 @@ inhuman
 interaktiv
 isvann
 kapitalist
-kjemoterapi
 klossmajor
 kollaboratør
 kolonist
@@ -11136,7 +10447,6 @@ minigolf
 mistillit
 møl
 mørkredd
-obskøn
 oppfattelse
 oppklaring
 oppsvulmet
@@ -11145,7 +10455,6 @@ overkant
 overmodig
 overmot
 papirkurv
-pappskalle
 pidestall
 piercing
 platespiller
@@ -11162,10 +10471,8 @@ skamfere
 skateboard
 sommerskole
 stabilisator
-statsfengsel
 stesøster
 stjernebilde
-straffange
 stusse
 surpomp
 såkorn
@@ -11178,7 +10485,6 @@ tullebukk
 ubetenksom
 ufordragelig
 ultrafiolett
-underliv
 urverk
 uråd
 utgraving
@@ -11215,7 +10521,6 @@ celsius
 dansetrinn
 dov
 ekstrajobb
-endelikt
 engstelse
 etterlengtet
 evigvarende
@@ -11224,7 +10529,6 @@ familienavn
 fargeblind
 farsott
 flod
-flyulykke
 format
 frimurer
 geistlig
@@ -11246,7 +10550,6 @@ kimse
 kloremerke
 latskap
 leieavtale
-likbil
 lokasjon
 mammadalt
 menneskerase
@@ -11266,7 +10569,6 @@ preferanse
 pusling
 pysjamas
 påfølgende
-quisling
 reaktivere
 reiserute
 rensing
@@ -11301,7 +10603,6 @@ utopia
 veronika
 viljesterk
 vinduskarm
-viril
 årslønn
 stam
 veksel
@@ -11310,7 +10611,6 @@ krysser
 synk
 snabb
 funkle
-røyker
 nordboer
 ars
 liter
@@ -11333,7 +10633,6 @@ begrunne
 begrunnelse
 behjelpelig
 blodbank
-blodpøl
 bringebær
 brink
 brohode
@@ -11350,7 +10649,6 @@ fartsbot
 femstjerners
 fluktvei
 fordype
-forkrøplet
 forkulle
 fotarbeid
 framgangsrik
@@ -11378,10 +10676,8 @@ innhylle
 innkvartere
 karbon
 konkylie
-krigsmaskin
 kromosom
 krønike
-kvelertak
 legetime
 livaktig
 løsunge
@@ -11392,7 +10688,6 @@ mons
 motpart
 nattehimmel
 nek
-nikotin
 nostalgi
 omorganisere
 pastill
@@ -11459,7 +10754,6 @@ demme
 elektron
 fax
 flyver
-fordrukken
 forvisse
 fosterfar
 fotmassasje
@@ -11483,8 +10777,6 @@ koalisjon
 kolonisere
 konsis
 kosmonaut
-krigsbytte
-krigsinnsats
 kubikkmeter
 kuli
 kvesse
@@ -11527,7 +10819,6 @@ skildring
 smuglergods
 snøfnugg
 somalisk
-spiritus
 spørreskjema
 stadfeste
 startkapital
@@ -11540,7 +10831,6 @@ uforbederlig
 usårlig
 utmanøvrere
 vansire
-vanskapt
 varmeskjold
 veikro
 venstrehånd
@@ -11551,7 +10841,6 @@ dovne
 bard
 mausoleum
 skreve
-pryl
 børsnotere
 fasong
 avløser
@@ -11573,7 +10862,6 @@ plask
 utlån
 tilkomme
 albatross
-alkoholisme
 ambolt
 anbringe
 avokado
@@ -11588,7 +10876,6 @@ bistro
 blazer
 boots
 brusk
-deprimert
 dunkel
 dåne
 dørstokk
@@ -11603,15 +10890,12 @@ forringe
 forurensing
 galaktisk
 genuin
-ghb
-giljotin
 gjentakelse
 gjerrigknark
 granitt
 gårdbruker
 hissigpropp
 hoffmann
-hungersnød
 hårfin
 høyrehånd
 høyvann
@@ -11652,7 +10936,6 @@ papirlapp
 persille
 pinefull
 pore
-promille
 proton
 pyton
 resolusjon
@@ -11677,7 +10960,6 @@ ukedag
 uprovosert
 utagere
 vaktliste
-varselskudd
 veddeløp
 vestibyle
 vrakrest
@@ -11730,10 +11012,8 @@ bestekompis
 bjelleklang
 boligområde
 bremsespor
-depressiv
 diagnostikk
 eiendomsrett
-eskortepike
 estetisk
 etternøler
 ferskvann
@@ -11829,8 +11109,6 @@ avbrekk
 avisartikkel
 badehus
 bakkestyrke
-banneord
-barnemorder
 barneseng
 beduin
 benektelse
@@ -11848,7 +11126,6 @@ dimittere
 disputt
 dory
 drømmeverden
-dødstall
 feilmargin
 feriedag
 fiesta
@@ -11860,7 +11137,6 @@ forekomst
 formørkelse
 forsvarlig
 fortøyning
-frekkas
 gas
 genom
 gevir
@@ -11869,10 +11145,8 @@ golfspiller
 grønnkål
 gudegave
 gullalder
-hallusinogen
 halvferdig
 hamp
-harakiri
 hjørnestein
 hydraulisk
 håndsrekning
@@ -11883,7 +11157,6 @@ innsiktsfull
 jevnbyrdig
 jokke
 kalium
-kannibalisme
 kjenning
 kole
 komposisjon
@@ -11891,9 +11164,7 @@ kontrollør
 kreditor
 krysning
 lasteplan
-lobotomi
 lyshåret
-løsesum
 naturkraft
 neon
 notorisk
@@ -11914,7 +11185,6 @@ sidedør
 sjøstjerne
 skoletur
 snøskred
-straffedømt
 søkkrik
 tannkjøtt
 tannløs
@@ -11934,10 +11204,8 @@ utdeling
 utilregnelig
 uvirksom
 uåpnet
-vanskapning
 vepsebol
 vidåpen
-vinglass
 våtserviett
 yrkesmessig
 ærgjerrig
@@ -11950,7 +11218,6 @@ tårne
 innspill
 pushe
 linke
-patte
 skabbet
 pling
 vrikk
@@ -11968,9 +11235,7 @@ akvedukt
 alskens
 aminosyre
 annullering
-antraks
 artefakt
-atomrakett
 avløsning
 badesalt
 baht
@@ -11983,7 +11248,6 @@ boogie
 briljere
 brukernavn
 båtsmann
-domfellelse
 eksos
 ekthet
 enkelhet
@@ -12013,19 +11277,15 @@ kabal
 kameleon
 keeper
 kimono
-kjødelig
 kjøkkengulv
-knivstikking
 kommentator
 kontrovers
 koreografi
 koriander
-kretsfengsel
 kundeservice
 langhelg
 lavvann
 letthet
-maltraktere
 mantra
 maskara
 matboks
@@ -12033,7 +11293,6 @@ modernisere
 mokka
 nøyaktighet
 opal
-opiat
 opinion
 oppblåsbar
 osman
@@ -12053,7 +11312,6 @@ sjekkpunkt
 sjøvann
 skaperverk
 skolearbeid
-slavearbeid
 småfolk
 småstein
 snillhet
@@ -12081,7 +11339,6 @@ vasall
 vegetasjon
 veto
 vismann
-ølflaske
 østkant
 skrukke
 boikott
@@ -12106,7 +11363,6 @@ kvantum
 rasle
 riv
 hop
-afrodisiakum
 aksjeeier
 amatørmessig
 aorta
@@ -12118,9 +11374,7 @@ blålys
 borre
 bygrense
 caddie
-dement
 dolle
-domfelle
 dreng
 embryo
 ensemble
@@ -12142,15 +11396,12 @@ halvgud
 handtere
 havnesjef
 hipster
-homofob
 hundrings
 immigrasjon
 ingefær
 inngravere
 innkalling
-jækla
 kajakk
-kausjonist
 klesbutikk
 knøttliten
 kompressor
@@ -12167,7 +11418,6 @@ luftrør
 lyrisk
 lysestake
 maskering
-metadon
 metallisk
 midtbane
 mix
@@ -12182,8 +11432,6 @@ oppsatt
 otte
 overarbeide
 overleppe
-overvekt
-perversjon
 petunia
 pjokk
 pleierske
@@ -12196,7 +11444,6 @@ riff
 sjømat
 skjød
 skruball
-sodoma
 sogneprest
 sonett
 sosialisme
@@ -12235,7 +11482,6 @@ visualisere
 prospekt
 innby
 dille
-spidd
 pøse
 tukte
 skøyer
@@ -12256,7 +11502,6 @@ tyte
 duste
 klor
 adonis
-amputasjon
 astrofysiker
 astrologi
 astronomisk
@@ -12278,11 +11523,9 @@ eplejuice
 event
 familiefirma
 farsdag
-fengselsfugl
 filmteam
 flaggskip
 fordekt
-forplante
 forsnakke
 forsvarssjef
 fortøye
@@ -12310,12 +11553,10 @@ klebrig
 koala
 kongehus
 kongressvalg
-krigsråd
 kruttønne
 kåring
 landlig
 lavmål
-lemlestelse
 linjal
 lyseblå
 lysne
@@ -12352,7 +11593,6 @@ sprudle
 steinbukk
 stormfull
 storseil
-straffarbeid
 støttann
 svingning
 sykehjem
@@ -12368,7 +11608,6 @@ tvetydig
 uangripelig
 ungjente
 upersonlig
-utedo
 utvetydig
 valle
 vannledning
@@ -12378,7 +11617,6 @@ velbehag
 veloppdragen
 vott
 ømfintlig
-minelegge
 kjensel
 oppstand
 spott
@@ -12407,9 +11645,7 @@ biting
 blinklys
 bonuspoeng
 botaniker
-brannstifter
 deltidsjobb
-drapsoffer
 dyreart
 erkjennelse
 ester
@@ -12424,13 +11660,10 @@ fysiologisk
 gallup
 gaupe
 gjen
-granatsplint
 hedersmann
 hertz
-hofteholder
 hovedbok
 hårbånd
-hønsehjerne
 indikator
 ion
 jordeier
@@ -12446,13 +11679,10 @@ leddgikt
 lulle
 lux
 lydopptak
-lynsjing
 maurtue
 melankoli
 meridian
 mikrofilm
-mordbrann
-morkake
 morsmelk
 mørkeredd
 mørkleggelse
@@ -12469,7 +11699,6 @@ pengesekk
 peppermø
 periodisk
 pessimist
-politivold
 prekær
 pukkelrygg
 reklamebyrå
@@ -12489,7 +11718,6 @@ smilehull
 smårolling
 solbrun
 sovesofa
-spjæling
 sprettert
 staselig
 staving
@@ -12506,7 +11734,6 @@ ullteppe
 usikret
 vandalisme
 venteværelse
-vibrator
 vokabular
 vuggesang
 walkietalkie
@@ -12518,14 +11745,11 @@ glemsk
 piffe
 brenner
 nyskape
-pimpe
 maken
 trumf
 overstige
-bomber
 nova
 belt
-rusmisbruk
 punch
 hykle
 fusk
@@ -12538,7 +11762,6 @@ arvtager
 assimilere
 autisme
 automobil
-ballistikk
 beboelig
 binær
 biprodukt
@@ -12557,14 +11780,11 @@ byggmester
 desertering
 doktrine
 dukkehus
-dødshjelp
-dødsliste
 eksem
 ekspress
 elitestyrke
 energidrikk
 eplekake
-fedme
 feilplassert
 feilslått
 felespiller
@@ -12580,7 +11800,6 @@ hardnakket
 havregryn
 helsesøster
 hjemlig
-hjertesvikt
 hjulspor
 innbefatte
 jeksel
@@ -12592,15 +11811,12 @@ kinnskjegg
 kjøkkenkniv
 klerk
 kortfattet
-kreftsvulst
-krematorium
 krigersk
 lagerlokale
 legeteam
 legitimere
 lekepistol
 limbo
-lovbryter
 lufttett
 lusing
 lutfattig
@@ -12633,10 +11849,8 @@ sekkepipe
 sjefredaktør
 sjelefred
 skau
-skjeløyd
 skrytepave
 skøytebane
-slibrig
 snekre
 sopran
 soveværelse
@@ -12650,8 +11864,6 @@ testperson
 tranebær
 trupp
 tyfon
-tæring
-tølper
 uholdbar
 uløselig
 urettmessig
@@ -12664,8 +11876,6 @@ vegre
 veksthormon
 velgående
 vertskap
-vevsprøve
-vinsmaking
 virre
 øyehule
 kvitre
@@ -12677,7 +11887,6 @@ hjemmehjelp
 nyankommen
 ore
 pale
-slavehandler
 klirre
 klink
 trette
@@ -12717,7 +11926,6 @@ dyrking
 elastisk
 eremitt
 falleferdig
-fascistisk
 fastlenket
 fiat
 fjellvegg
@@ -12739,7 +11947,6 @@ hastesak
 helsestudio
 historietime
 hjernestamme
-homofili
 hundehus
 husfrue
 hårløs
@@ -12747,7 +11954,6 @@ imitator
 integrering
 isotop
 isskulptur
-jukke
 kategorisere
 kjølesystem
 klassefest
@@ -12777,13 +11983,11 @@ medspiller
 menneskebarn
 metallbit
 milliliter
-mitraljøse
 moll
 monoton
 motstykke
 nedoverbakke
 nyrestein
-nyresvikt
 omfavnelse
 oppføring
 oppstemt
@@ -12830,7 +12034,6 @@ supermakt
 surfebrett
 sykelugar
 tars
-terrorgruppe
 testpilot
 tidskapsel
 tidsmessig
@@ -12840,7 +12043,6 @@ troppssjef
 ustø
 vannseng
 vekking
-voldsmann
 zappe
 æreskodeks
 handler
@@ -12872,7 +12074,6 @@ brekk
 trav
 fragmentere
 skilling
-absint
 akustisk
 allsidig
 anklagelse
@@ -12881,9 +12082,7 @@ anselig
 asosial
 bakmann
 bakverk
-befruktning
 besørge
-bisettelse
 blomkål
 bløthjertet
 brannfarlig
@@ -12915,7 +12114,6 @@ generalstab
 glupsk
 grensevakt
 hakekors
-halshugging
 handlevogn
 hastig
 hose
@@ -12943,7 +12141,6 @@ masturbere
 meieri
 menneskejakt
 molo
-mordoffer
 myse
 newyorker
 nordvestre
@@ -13052,7 +12249,6 @@ blafre
 blodsbånd
 bortvise
 bosnisk
-brannbombe
 brannstige
 bruktbil
 bråte
@@ -13101,7 +12297,6 @@ kjernekar
 kjølne
 korgutt
 kraftstasjon
-kumøkk
 kyborg
 lagånd
 landsforvise
@@ -13287,7 +12482,6 @@ mindreverdig
 månelanding
 mørkerom
 nedbrent
-nedslakting
 nedslått
 nordvestlig
 nymfoman
@@ -13427,7 +12621,6 @@ innskrive
 istid
 joggetur
 kirketårn
-kjernevåpen
 klartekst
 kleptoman
 kolbe
@@ -13444,7 +12637,6 @@ kyssesyke
 lagmann
 landkrabbe
 langfinger
-likkiste
 lineær
 luftgevær
 løsgjengeri
@@ -13516,7 +12708,6 @@ verdensvant
 viderekoble
 viseminister
 visergutt
-vådeskudd
 westernfilm
 ønskelig
 dekret
@@ -13774,9 +12965,6 @@ dobbeltspill
 dragning
 dristighet
 duellant
-dødbringende
-døddrukken
-dødsskvadron
 edsvoren
 eiendommelig
 ekstranummer
@@ -13905,7 +13093,6 @@ ubevegelig
 ufullkommen
 underlag
 unndra
-urinal
 usnakket
 uvelkommen
 vannkant
@@ -14089,7 +13276,6 @@ organisering
 panisk
 passepartout
 pipelyd
-pistolskudd
 politikorps
 polyester
 potent
@@ -14118,7 +13304,6 @@ skjendig
 skolesystem
 skuring
 smittebærer
-snikmord
 snorking
 snutt
 soft
@@ -14212,7 +13397,6 @@ bilbatteri
 bilsete
 bilvindu
 blest
-blodtørst
 boardingkort
 boggi
 boligblokk
@@ -14227,8 +13411,6 @@ deltagelse
 direktelinje
 dopamin
 dosering
-drapstiltale
-drapstrussel
 dronningmor
 dyrepasser
 ekskrement
@@ -14371,7 +13553,6 @@ tare
 taverna
 telefonboks
 tennistime
-torturkammer
 trengsel
 treningsøkt
 trylledrikk
@@ -14462,7 +13643,6 @@ demoralisere
 demre
 diktat
 dobbeltrom
-dumskap
 epileptiker
 fjellkjede
 flashback
@@ -14621,7 +13801,6 @@ ulykkesfugl
 umenneske
 umulighet
 upåklagelig
-urinrør
 urmaker
 useriøs
 valte
@@ -14679,7 +13858,6 @@ betagende
 bilalarm
 blasert
 blasfemisk
-blodsprut
 bløtkake
 bokmerke
 bortførelse
@@ -14808,7 +13986,6 @@ soyasaus
 sparsom
 sporhund
 sprøing
-spyttslikker
 stadighet
 steady
 stolrygg
@@ -14871,7 +14048,6 @@ hekke
 diss
 vake
 sukkersyke
-fyllekjører
 skissere
 varsler
 krass
@@ -14907,7 +14083,6 @@ drømmekvinne
 duftlys
 dyse
 dødsdag
-dødsoffer
 dødstrøtt
 edruelighet
 enecelle
@@ -14981,7 +14156,6 @@ landsbyfolk
 laud
 legetilsyn
 libysk
-likvidering
 livgarde
 lokalnyhet
 luftstyrke
@@ -15220,7 +14394,6 @@ fortumlet
 fribryting
 frikvarter
 fritak
-fyllesjuk
 fåmælt
 ganglag
 gapestokk
@@ -15363,7 +14536,6 @@ toksin
 tomatsuppe
 toroms
 torpedere
-torturist
 trace
 tronsal
 turistklasse
@@ -15606,7 +14778,6 @@ springkniv
 spåmann
 stamtavle
 statsfiende
-steindød
 stoffri
 storfe
 stortå
@@ -15620,7 +14791,6 @@ svartmale
 særeie
 særhet
 talerstol
-tarmgass
 tjenerinne
 tobeint
 toddy
@@ -15652,7 +14822,6 @@ velsmurt
 vigør
 vindusplass
 vittighet
-våpenbruk
 åpningsdag
 ærekrenkelse
 økenavn
@@ -15703,7 +14872,6 @@ lyste
 råke
 abdisere
 akronym
-alkoholisert
 annenpilot
 apokalyptisk
 arild
@@ -16063,7 +15231,6 @@ duplisere
 dødsøyeblikk
 elektrolytt
 elevråd
-endetarm
 ettroms
 evolusjonær
 fadervår
@@ -16272,7 +15439,6 @@ ulvehi
 umotivert
 unnskylding
 uopplyst
-urinering
 utladning
 utskille
 uutgrunnelig
@@ -16286,7 +15452,6 @@ vikariat
 vindkast
 vinterferie
 vitterlig
-voldsbruk
 vågestykke
 våpenfabrikk
 vårdag
@@ -16369,7 +15534,6 @@ diskreditere
 distinksjon
 dongeribukse
 dårehus
-dødsulykke
 entusiast
 epidural
 fairway
@@ -16466,7 +15630,6 @@ lateral
 legekunst
 legestudent
 leteaksjon
-likskue
 lilleputt
 lotion
 lovverk
@@ -16707,7 +15870,6 @@ dramatiker
 dressjakke
 dryppert
 dyreklinikk
-dødsstøt
 egenkapital
 ekstraarbeid
 ellevill
@@ -16733,7 +15895,6 @@ fremtoning
 friskmelde
 froskemann
 fulltidsjobb
-fyllebøtte
 fårekjøtt
 gatekamp
 gemytt
@@ -16797,7 +15958,6 @@ lastebåt
 laurbær
 lavalder
 legerapport
-likbål
 lingvist
 livsgnist
 livslyst
@@ -16909,7 +16069,6 @@ tosifret
 trading
 treging
 trestykke
-trippeldrap
 trykkbølge
 tvetydighet
 tålmod
@@ -17055,7 +16214,6 @@ fulladet
 furie
 furutre
 fut
-fyllekule
 fårehund
 følelsesliv
 førerprøve
@@ -17134,7 +16292,6 @@ landtur
 langbeint
 legalisering
 levealder
-likklede
 livsoppgave
 loddtrekning
 lovgivende
@@ -17145,7 +16302,6 @@ lærerjobb
 madrigal
 manko
 marginal
-martyrdød
 matrasjon
 medfart
 mellomlegg
@@ -17404,7 +16560,6 @@ diskos
 dorull
 drakme
 dressur
-dødskamp
 edelweiss
 eksforlovede
 ektoplasma
@@ -17580,7 +16735,6 @@ rustikk
 rytmisk
 rødglødende
 rødstrupe
-røykbombe
 sedertre
 selvhat
 selvinnsikt
@@ -17670,7 +16824,6 @@ verdensbilde
 vindretning
 vindstille
 voldelighet
-våpensmugler
 ørepynt
 tilte
 stemmer
@@ -18064,7 +17217,6 @@ eiesyk
 vellyst
 dvask
 geriljakrig
-blodhevn
 brei
 stenograf
 spennende
@@ -18161,9 +17313,7 @@ drømmehjem
 dusjhode
 dvergstjerne
 dykkerutstyr
-dødsangst
 dødsfiende
-dødsleir
 dørlås
 egentid
 egosentrisk
@@ -18173,7 +17323,6 @@ emirat
 englender
 ensbetydende
 ernæring
-erotikk
 etterfylle
 evinnelig
 fagott
@@ -18195,7 +17344,6 @@ freestyle
 freske
 frittalende
 fuglebok
-fyllefest
 gallion
 gassangrep
 gatefeier
@@ -18403,7 +17551,6 @@ spoiler
 sporbar
 sprelsk
 språklig
-spytting
 stepping
 stivpynte
 storeslem
@@ -18558,7 +17705,6 @@ blomstring
 bokseklubb
 bosnier
 boyband
-byllepest
 børskrakk
 californisk
 callgirl
@@ -18572,7 +17718,6 @@ dunking
 duve
 dysleksi
 dyvåt
-dødsstivhet
 døsig
 eggeplomme
 ejakulasjon
@@ -18713,7 +17858,6 @@ leverskade
 levitt
 liaison
 likefram
-liksvøp
 lovart
 lovbok
 lufting
@@ -18731,7 +17875,6 @@ mammografi
 mannsalder
 marinbiolog
 marsipan
-massedrap
 mellomlande
 menneskeeter
 militærkupp
@@ -18769,7 +17912,6 @@ pediatri
 pelskåpe
 pengefolk
 perforere
-perversitet
 peugeot
 pinneved
 planteskole
@@ -18820,7 +17962,6 @@ skoleområde
 skremming
 skrøpelighet
 slagkraftig
-slakterkniv
 slapphet
 slumkvarter
 slåsshanske
@@ -19031,7 +18172,6 @@ desibel
 detonering
 dominoeffekt
 dongeri
-drapssted
 dyptgående
 dyreforsøk
 dyrkbar
@@ -19168,7 +18308,6 @@ landhockey
 lavine
 legeattest
 lekestue
-lemlesting
 lesebok
 lesehest
 leverpostei
@@ -19210,7 +18349,6 @@ myntsamling
 måtehold
 nedbrytbar
 nedskutt
-nedskyting
 nesespray
 nominering
 nudist
@@ -19419,7 +18557,6 @@ gulp
 aula
 sleik
 komp
-snørret
 rokk
 blåser
 postere
@@ -19440,7 +18577,6 @@ heim
 tilrå
 husvarm
 kveke
-snørrete
 jogger
 klamme
 potensiale
@@ -19497,14 +18633,12 @@ belage
 bengalsk
 benkepress
 bereist
-beskyting
 betablokker
 betimelig
 betongvegg
 bevandret
 bildekort
 biosfære
-blodskutt
 blåhval
 blåsyre
 brannvegg
@@ -19584,7 +18718,6 @@ fremmedspråk
 frivakt
 frukttre
 fugleflokk
-fyllearrest
 fyrvokter
 føling
 gelatin
@@ -19737,7 +18870,6 @@ oliventre
 oljelampe
 omarbeide
 omvendelse
-onanering
 onkologi
 opphøyelse
 oppnåelig
@@ -20194,7 +19326,6 @@ klorgass
 kloring
 klåing
 knallrød
-knivdrap
 knurring
 koalabjørn
 kodelås
@@ -20210,7 +19341,6 @@ korsfesting
 kosmetolog
 krabbeklo
 kraftselskap
-krigsenke
 krimbok
 kronometer
 kubus
@@ -20264,7 +19394,6 @@ misoppfatte
 missekåring
 mobilitet
 moratorium
-mordsted
 myggstikk
 myrlendt
 myrra
@@ -20349,7 +19478,6 @@ sedvane
 segregere
 seigmann
 seksårig
-selvmorder
 sengestolpe
 signalhorn
 sikringsboks
@@ -20619,12 +19747,10 @@ binne
 bisamrotte
 bjørneklem
 bjørneskinn
-blodsøl
 bobkjører
 boforhold
 bogey
 bokanmelder
-bombetokt
 botsgang
 brennesle
 brenselcelle
@@ -20666,8 +19792,6 @@ dykkerklokke
 dyrevern
 dysterhet
 dåsemikkel
-dødslengsel
-dødsskrik
 eksekutiv
 eksplisitt
 ekstrahjelp
@@ -20876,7 +20000,6 @@ modelltog
 modighet
 monetær
 montør
-morderske
 morgenfly
 morgentog
 moskusokse
@@ -21125,7 +20248,6 @@ vaktlag
 valør
 vannbøtte
 vannrasjon
-varselsskudd
 vaskekjeller
 vaskekte
 velduftende
@@ -21135,7 +20257,6 @@ velynder
 vemod
 venstrebein
 verdensdel
-verkebyll
 vibrato
 vidvinkel
 villelse
@@ -21330,7 +20451,6 @@ drømmeløs
 duplikat
 dusjing
 dyrevenn
-dødninghode
 dørstopper
 edruskap
 egenandel
@@ -21423,7 +20543,6 @@ hardne
 hawaier
 hegre
 heksebrygg
-heltedød
 hestehår
 hevarm
 hire
@@ -21433,7 +20552,6 @@ hornorkester
 hovedfelt
 hovedsete
 hundebitt
-hundelort
 husjakt
 huslærer
 hybelhus
@@ -21506,7 +20624,6 @@ kroppsåpning
 kryssfiner
 kråkebolle
 kveldsbønn
-kveling
 kverulere
 kybernetisk
 kålrabi
@@ -21628,7 +20745,6 @@ rettsinstans
 rettskrets
 ringbrynje
 risikofaktor
-ritualmord
 rockemusikk
 rocking
 rognebær
@@ -22012,7 +21128,6 @@ dissonans
 dobbeltsyn
 dosent
 dramaturgi
-drapsmotiv
 dribling
 dugnad
 dusen
@@ -22044,7 +21159,6 @@ familiebesøk
 familiebil
 familieeid
 familietur
-familievold
 fantasibilde
 fantasirik
 fatle
@@ -22223,7 +21337,6 @@ kollegial
 kolon
 kolonihage
 komposthaug
-kongemord
 kontraktør
 kopist
 kopter
@@ -22239,7 +21352,6 @@ kriminolog
 kriseteam
 kronvitne
 krutthorn
-krybbedød
 kulp
 kumelk
 kunststykke
@@ -22465,7 +21577,6 @@ steinhus
 stilleben
 stola
 stopping
-storrøyker
 storsjarmør
 strandlinje
 strigle
@@ -22539,7 +21650,6 @@ uforstående
 uinspirert
 umistelig
 underleppe
-urinblære
 usjenert
 usminket
 utbe
@@ -22570,8 +21680,6 @@ vinterdekk
 vinterdvale
 vinterstorm
 voggevise
-voldsepisode
-voldsoffer
 whist
 ågerkarl
 åndsverk
@@ -22609,7 +21717,6 @@ tjor
 vinn
 innestå
 sause
-kjederøyke
 storsvindel
 traktere
 monne
@@ -22708,7 +21815,6 @@ bandolær
 bankrøver
 banksystem
 barbecue
-barnedrap
 barnesko
 barnlig
 barnål
@@ -22782,7 +21888,6 @@ dyptfølt
 dyptliggende
 dyslektiker
 dyslektisk
-dødsralling
 dødsredd
 dødsstille
 døgnrytme
@@ -22852,7 +21957,6 @@ frivol
 frokostmøte
 fruktfat
 frysepunkt
-fugleskitt
 furukongle
 fyrstelig
 gallamiddag
@@ -22867,7 +21971,6 @@ gebursdag
 geiranger
 gestikulere
 geværskudd
-giftmorder
 gjerdestolpe
 gjerrighet
 gjørmebad
@@ -23215,7 +22318,6 @@ skøyting
 slagferdig
 slippers
 smiling
-smugrøyke
 snarvisitt
 snippkjole
 snuplass
@@ -23227,7 +22329,6 @@ sparknekt
 spesialtrent
 spillmaskin
 springskalle
-spyflue
 spying
 stabbe
 stafettlag
@@ -23524,7 +22625,6 @@ bedugget
 bedømming
 beiteland
 beltebil
-bensinbombe
 bestialitet
 betenkning
 betenksom
@@ -23625,7 +22725,6 @@ etterfest
 ettersende
 etterstrebe
 eukalyptus
-fadermord
 fagbevegelse
 fagperson
 faktafeil
@@ -23700,14 +22799,12 @@ fritidshjem
 frydefull
 fullskala
 fulltegnet
-fyllefant
 fysak
 fødselsve
 førsteelsker
 gallerist
 gartneri
 gateliv
-gatevold
 gear
 geopolitikk
 geranium
@@ -23910,7 +23007,6 @@ letting
 lettkjøpt
 levitere
 liggestol
-likhund
 livredning
 livreim
 livsglad
@@ -24090,7 +23186,6 @@ rundgang
 runding
 rundspørring
 runestein
-rusproblem
 ryggfinne
 rådgiving
 råkost
@@ -24151,11 +23246,9 @@ sløy
 småbruker
 småfugl
 snarrådighet
-snikskyting
 snile
 snøfonn
 snøfreser
-snørrhoven
 soyabønne
 sparkel
 spekulant
@@ -24213,8 +23306,6 @@ tekjele
 teltduk
 tematisk
 tenåringsmor
-terrormål
-terrorregime
 teservise
 testanlegg
 tetne
@@ -24515,14 +23606,12 @@ blodbane
 blåmuggost
 blærekatarr
 boligfelt
-bombenedslag
 bondesjakk
 bondetuppe
 borgerrett
 branngate
 brannvakt
 breakdance
-brevbombe
 brukergruppe
 brukskonto
 brystfager
@@ -24558,7 +23647,6 @@ distre
 djervhet
 dobbeltløpet
 draperi
-drapsdom
 dressbukse
 drivaksel
 druesaft
@@ -24670,7 +23758,6 @@ førjul
 førskolebarn
 føydal
 gangbru
-gassbombe
 gastronomi
 gateadresse
 gateløp
@@ -24920,7 +24007,6 @@ leirsjef
 lettlivet
 libretto
 likendes
-likfunn
 liknelse
 limejuice
 linfrø
@@ -24994,7 +24080,6 @@ modulator
 mohikaner
 mononukleose
 monotoni
-mordanklage
 morgendis
 morin
 morsfølelse
@@ -25028,7 +24113,6 @@ nynning
 nyresykdom
 nyttårstale
 nyvinning
-nådeskudd
 næringskilde
 nøkkelrolle
 oblat
@@ -25192,7 +24276,6 @@ skytedrama
 skålpund
 skånsel
 slacks
-slaktekniv
 slengbukse
 slovakisk
 slumområde
@@ -25229,7 +24312,6 @@ statutt
 stemming
 steppesko
 sterilitet
-stikkvåpen
 stillegående
 storbank
 stormfugl
@@ -25577,7 +24659,6 @@ avtagende
 ayatolla
 bakdekk
 bakerovn
-bakfyll
 bakvakt
 balanseror
 ballkort
@@ -25698,7 +24779,6 @@ dromedar
 drømmeliv
 dying
 dåpskjole
-dødning
 dødpunkt
 dødsmåte
 dødstrett
@@ -25870,7 +24950,6 @@ helseklubb
 helsides
 helskjegg
 henfaren
-henretting
 hermelin
 heroisme
 hevntanke
@@ -26608,7 +25687,6 @@ vognskjul
 voksenverden
 volumknapp
 vralte
-våpenarsenal
 væromslag
 værtjeneste
 yrkestittel
@@ -26730,7 +25808,6 @@ flyvinge
 fortegn
 kinks
 kaffekjele
-blodflekket
 hjertevarm
 kuste
 nobelkomite
@@ -26848,7 +25925,6 @@ bardun
 bari
 barneklubb
 barnemor
-barnemord
 barnesikring
 barneskrik
 barnestemme
@@ -26896,7 +25972,6 @@ boi
 bokskap
 boligjakt
 bolverk
-bombeaksjon
 bombemål
 bomvei
 bondeopprør
@@ -26983,7 +26058,6 @@ dovenpels
 drabant
 dragkamp
 dragracing
-drapsdømt
 drikkbar
 drivis
 drømmested
@@ -26994,7 +26068,6 @@ dyrefett
 dyreflokk
 dyrevelferd
 dødsfare
-dødsfrykt
 døing
 dørtelefon
 døråpner
@@ -27069,7 +26142,6 @@ flasketut
 flatbrød
 flikkflakk
 florlett
-fluelort
 fluorescens
 flygerskole
 flykapring
@@ -27430,8 +26502,6 @@ lepton
 lettfattelig
 levested
 levevei
-likkjeller
-likrøver
 livskrise
 livsvisdom
 livvest
@@ -27528,7 +26598,6 @@ mynde
 myrområde
 møbelsnekker
 møteplan
-nakkeskudd
 napolitansk
 narrativ
 nattdrakt
@@ -27990,7 +27059,6 @@ ungfole
 urenslig
 urimelighet
 urinstinkt
-urintest
 urkomisk
 urkraft
 urmenneske
@@ -28088,7 +27156,6 @@ kalligraf
 veite
 flyter
 ante
-rusmisbruker
 lobbe
 sausenebb
 sjekksvindel
@@ -28478,8 +27545,6 @@ dyrkning
 dysplasi
 dåpsgave
 dåraktig
-dødsdans
-dødsmaske
 dødsmesse
 døgndrift
 døgnvakt
@@ -28645,8 +27710,6 @@ fruktose
 fuglebrett
 fuglenavn
 furuskog
-fyllebråk
-fylleprat
 fynd
 fyring
 fyrstinne
@@ -28903,7 +27966,6 @@ kjøretid
 kjøttberg
 kjøttpølse
 klapring
-klasebombe
 klassekrig
 klippekort
 klosterkirke
@@ -29035,7 +28097,6 @@ lusking
 lydfilm
 lykkerus
 lysblink
-lystmorder
 lånebeløp
 lærervikar
 lærevillig
@@ -29101,7 +28162,6 @@ modest
 monografi
 monopolisere
 moralitet
-mordlysten
 mormonsk
 morselskap
 morsken
@@ -29167,7 +28227,6 @@ nytolkning
 nyttårskveld
 nådeløshet
 nøtteskrike
-nøytronbombe
 odalisk
 okkultisme
 oksebryst
@@ -29495,14 +28554,12 @@ spektrometer
 spesialsko
 spette
 spissmus
-splintbombe
 splitthopp
 spoling
 sprayflaske
 spretting
 springing
 språkøre
-spyttklyse
 spådomskunst
 stabbur
 stallplass
@@ -29625,7 +28682,6 @@ tonehøyde
 toppskatt
 toppspion
 tornet
-torturoffer
 toskeskap
 trafikkskilt
 trangsyn
@@ -29790,9 +28846,6 @@ vitsing
 vokskabinett
 vokskake
 vol
-voldsbølge
-voldssak
-vomfyll
 værmelder
 yrkesvalg
 ytterfrakk
@@ -30274,8 +29327,6 @@ dovenpeis
 drageflyging
 drakonisk
 drapering
-drapskvinne
-drapsredskap
 dreiebok
 dreieskive
 drengestue
@@ -30483,10 +29534,8 @@ fritenkende
 friuke
 frokostpause
 frøsen
-fuglemøkk
 fuksia
 fulltreff
-fusjonsbombe
 fyllstoff
 fyord
 fyrabend
@@ -30524,7 +29573,6 @@ geode
 geriljaleir
 ghostwriter
 giddeløs
-giftmord
 giktbrudden
 gimmik
 gipsarbeid
@@ -30892,7 +29940,6 @@ kosmolog
 kostnadskutt
 kosttillegg
 krabbing
-kreftbyll
 kretong
 krigsmann
 krigspensjon
@@ -31039,7 +30086,6 @@ marmorering
 maskeball
 maskinmann
 masseangrep
-massedød
 matdepot
 matfett
 matkjenner
@@ -31084,9 +30130,6 @@ misantrop
 mnemoteknisk
 modernisme
 modning
-mordkomplott
-mordplan
-mordtrussel
 morgenfrisk
 morgenstell
 morskompleks
@@ -31299,7 +30342,6 @@ rakettrampe
 rakettsystem
 raslelyd
 ratifisering
-rattfyll
 ravgal
 reagensrør
 redskapsbod
@@ -31355,8 +30397,6 @@ rullebånd
 rullepølse
 rundspille
 ruptur
-rusgift
-ruspåvirket
 rutertre
 rutinepreget
 ruting
@@ -31461,7 +30501,6 @@ skogbruk
 skogmus
 skognymfe
 skolesjef
-skoleskyting
 skolær
 skosverte
 skribling
@@ -31710,7 +30749,6 @@ toppolitiker
 toppserie
 toppstilling
 topptung
-torturmetode
 totalskadet
 totempåle
 trafikkøy
@@ -31893,7 +30931,6 @@ vitrineskap
 vittigper
 viviseksjon
 voldgiftssak
-voldsfilm
 votum
 vrakplyndrer
 vrangvillig
@@ -31921,7 +30958,6 @@ zinnia
 ærendsgutt
 æresbegrep
 æresdoktor
-æresdrap
 ødipal
 øking
 øldrikker
@@ -32554,8 +31590,6 @@ dyprød
 dyreskrott
 dyrespor
 dårekiste
-dødfødsel
-dødsbudskap
 døgnvillhet
 døsighet
 døvhørt
@@ -32733,7 +31767,6 @@ fløtefjes
 fløyelskjole
 fnisete
 foil
-folkedrap
 folkefest
 folkemunne
 folketrygd
@@ -32798,13 +31831,11 @@ fugemasse
 fuging
 fugleegg
 fugleekspert
-fuglelort
 fuglunge
 fullmoden
 furting
 fusking
 futurist
-fylleslag
 fyrtøy
 fånytte
 fårestek
@@ -33645,9 +32676,7 @@ møtehall
 møtesal
 møtetid
 nanbrød
-napalmbombe
 narhval
-narkoselger
 narraktig
 nasjonalrett
 nattblind
@@ -33928,7 +32957,6 @@ rosenolje
 roterom
 rotfrukt
 rotsystem
-rovmord
 rubidium
 rugekasse
 rundbiff
@@ -34331,8 +33359,6 @@ tenåringstid
 teppeselger
 terminering
 terping
-terrorbølge
-terrorvåpen
 testflyver
 testspørsmål
 testutstyr
@@ -34611,7 +33637,6 @@ vitriol
 vokallyd
 voksduk
 volang
-voldstrussel
 volve
 voyeur
 vranglære

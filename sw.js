@@ -22,7 +22,7 @@
 // All paths are RELATIVE: the game is served from /<slug>/ and is also framed
 // by the arcade from a sibling directory.
 
-const VERSION = 'v0.1.0'; // the first board: a word search in a garden, nb and en
+const VERSION = 'v0.1.1'; // the gnome went back to stand by the fence
 const PREFIX = 'ordhagen-';
 const CACHE = `${PREFIX}${VERSION}`;
 

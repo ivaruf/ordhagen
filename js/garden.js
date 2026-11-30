@@ -12,9 +12,10 @@
  * highlight here sits top-left and every shadow falls bottom-right), clouds,
  * two ranges of hazy hills with round trees, a clipped hedge, a white picket
  * fence, a border of hollyhocks, tulips, daisies and lavender along it, the
- * mown lawn with its stripes and blades, a stepping-stone path, a watering
- * can, a garden gnome with his spade and a terracotta pot standing behind
- * the foreground beds that frame the bottom corners, and a soft vignette. A seeded RNG keyed on the size, so a resize repaints the
+ * a garden gnome with his spade back among the hollyhocks, the mown lawn
+ * with its stripes and blades, a stepping-stone path, a watering can and a
+ * terracotta pot standing behind the foreground beds that frame the bottom
+ * corners, and a soft vignette. A seeded RNG keyed on the size, so a resize repaints the
  * same garden rather than a new one.
  *
  * THE LIFE, on two canvases at 1× (small, soft things moving; sharpness buys
@@ -650,6 +651,11 @@ function paint(ctx, w, h) {
   // The border along the fence: hollyhocks against it, the rest in front.
   for (let x = w * 0.04; x < w; x += w * (0.09 + rand() * 0.08)) hollyhock(ctx, x, fenceBase + 4, h * (0.12 + rand() * 0.04), FLOWER[[0, 2, 0, 4][Math.floor(rand() * 4)]], rand);
   border(ctx, -10, w + 10, fenceBase + h * 0.03, m * 0.09, rand);
+  // The gnome stands back by the fence (the owner moved him there), in
+  // front of the border so the flowers never hide his face, his boots
+  // tucked into a clump of leaves.
+  gnome(ctx, w * 0.17, fenceBase + h * 0.05, h * 0.1);
+  foliage(ctx, w * 0.17 + h * 0.01, fenceBase + h * 0.062, m * 0.045, rand);
   // A path of stepping stones from the viewer toward the fence.
   for (let i = 0; i < 7; i++) {
     const t = i / 6;
@@ -662,7 +668,6 @@ function paint(ctx, w, h) {
   // top of the flowers).
   sunflower(ctx, w * 0.93, h - m * 0.06, m * 0.32);
   wateringCan(ctx, w * 0.12, h - m * 0.1, m * 0.14);
-  gnome(ctx, w * (portrait ? 0.3 : 0.26), h - m * 0.13, m * 0.19);
   pot(ctx, w * 0.82, h - m * 0.08, m * 0.13, rand);
   border(ctx, -m * 0.05, w * (portrait ? 0.3 : 0.22), h + m * 0.02, m * 0.16, rand);
   border(ctx, w * (portrait ? 0.72 : 0.8), w + m * 0.05, h + m * 0.02, m * 0.16, rand);

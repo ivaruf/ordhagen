@@ -13,8 +13,14 @@
  *   -> { size, grid: string[size*size], words: [{ w, r, c, dr, dc }] }
  *
  * DIFFICULTY (DESIGN.md §1) is a slice of the frequency-ordered list and a
- * set of directions; nothing else. A word goes in at a random start in a
- * random allowed direction and may cross another where the letters agree;
+ * set of directions; nothing else. A word goes in at a random start and may
+ * cross another where the letters agree. DIRECTIONS ARE DEALT IN TURN from a
+ * shuffled deck, not rolled per word: with 7 to 11 words a roll can leave a
+ * board nearly all one way (the first player, 2026-11-30: "nesten alt
+ * loddrett"), and since long words fit a diagonal less often, rolling also
+ * starved the diagonals to a fifth of a Medium board. A word that will not
+ * fit the direction it was dealt goes back, and after a few misses in a row
+ * the turn moves on, so a crowded board cannot stall;
  * hard boards try a few crossings first, because overlaps are what make a
  * newspaper puzzle hard to read. A word that is part of another word on the
  * same board is refused (ROSE beside ROSER), since finding one inside the
@@ -102,14 +108,27 @@ export function makeBoard({ words, size, level, rand = Math.random, letters, ski
   const grid = new Array(size * size).fill('');
   const placed = [];
   const chosen = [];
-  let tries = 0;
+  const deck = dirs.slice();
+  for (let i = deck.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [deck[i], deck[j]] = [deck[j], deck[i]];
+  }
+  let tries = 0, turn = 0, misses = 0;
 
   while (placed.length < want && tries < want * 40 && pool.length) {
     tries++;
     const w = pool[Math.floor(rand() * pool.length)];
     if (chosen.some((o) => o.includes(w) || w.includes(o))) continue;
-    const spot = place(grid, size, w, dirs, rand, level === 'hard');
-    if (!spot) continue;
+    const spot = place(grid, size, w, deck[turn % deck.length], rand, level === 'hard');
+    if (!spot) {
+      if (++misses >= 8) {
+        turn++;
+        misses = 0;
+      }
+      continue;
+    }
+    turn++;
+    misses = 0;
     chosen.push(w);
     placed.push({ w, ...spot });
   }
@@ -136,18 +155,17 @@ function fits(grid, size, w, r, c, dr, dc) {
   return cross === w.length ? -1 : cross; // lying wholly on another word is no word at all
 }
 
-function place(grid, size, w, dirs, rand, preferCross) {
+function place(grid, size, w, [dr, dc], rand, preferCross) {
   let best = null;
   for (let t = 0; t < 60; t++) {
-    const [dr, dc] = dirs[Math.floor(rand() * dirs.length)];
     const r = Math.floor(rand() * size), c = Math.floor(rand() * size);
     const cross = fits(grid, size, w, r, c, dr, dc);
     if (cross < 0) continue;
-    if (!best || cross > best.cross) best = { r, c, dr, dc, cross };
+    if (!best || cross > best.cross) best = { r, c, cross };
     if (!preferCross || cross > 0 || t > 30) break;
   }
   if (!best) return null;
-  const { r, c, dr, dc } = best;
+  const { r, c } = best;
   for (let i = 0; i < w.length; i++) grid[(r + dr * i) * size + c + dc * i] = w[i];
   return { r, c, dr, dc };
 }

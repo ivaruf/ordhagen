@@ -22,7 +22,7 @@
 // All paths are RELATIVE: the game is served from /<slug>/ and is also framed
 // by the arcade from a sibling directory.
 
-const VERSION = 'v0.1.2'; // a phone turned sideways keeps its board on screen, cutout and all
+const VERSION = 'v0.1.3'; // directions dealt in turn, and kinder words in Easy and Medium
 const PREFIX = 'ordhagen-';
 const CACHE = `${PREFIX}${VERSION}`;
 

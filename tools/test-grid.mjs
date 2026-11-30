@@ -19,6 +19,8 @@ const ALLOWED = {
   medium: ['0,1', '1,0', '1,1', '-1,1'],
 };
 
+const kind = (p) => (p.dr === 0 ? 'across' : p.dc === 0 ? 'down' : 'diag');
+
 for (const lang of ['nb', 'en']) {
   const words = read(`words/${lang}.txt`) || FAKE;
   const skip = read(`words/${lang}-skip.txt`) || ['dum'];
@@ -28,6 +30,12 @@ for (const lang of ['nb', 'en']) {
       for (let n = 0; n < 20; n++) {
         const b = makeBoard({ words, size, level, letters, skip });
         assert.equal(b.grid.length, size * size);
+        // Every board a mix: across and down within two of each other on Easy,
+        // and on Medium the diagonals (two of the four directions) never left out.
+        const ways = { across: 0, down: 0, diag: 0 };
+        for (const p of b.words) ways[kind(p)]++;
+        if (level === 'easy') assert.ok(Math.abs(ways.across - ways.down) <= 2, `${lang} easy ${size}: ${JSON.stringify(ways)}`);
+        if (level === 'medium' && b.words.length >= 7) assert.ok(ways.diag >= 2 && ways.across >= 1 && ways.down >= 1, `${lang} medium ${size}: ${JSON.stringify(ways)}`);
         assert.ok(b.grid.every((ch) => ch.length === 1), 'every cell has a letter');
         assert.ok(b.words.length >= 1, `${lang} ${level} ${size}: some words placed`);
         b.words.forEach((p, i) => {

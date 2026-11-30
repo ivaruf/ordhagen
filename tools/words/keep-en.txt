@@ -1,0 +1,51 @@
+# Words build.py would drop by rule, kept by judgement. Each one then ranks on
+# its own forms only (see the purpose block in build.py).
+
+# Spelled like a function word, but worth having as the noun, verb or
+# adjective.
+bar
+can      # a tin can
+extra
+inside
+like
+mine     # a coal mine
+near
+opposite
+outside
+own
+pace
+past
+round
+save
+worth
+
+# Contain a crude stem by accident.
+ballcock
+cockade
+cockatoo
+cockatrice
+cockcrow
+cockerel
+cockle
+cockleshell
+cockney
+cockpit
+cockroach
+cockscomb
+cocktail
+gamecock
+haycock
+peacock
+poppycock
+shuttlecock
+stopcock
+weathercock
+woodcock
+pimpernel
+sexagenarian
+sextant
+sextet
+sextuplet
+sexton
+transmute
+whorl

@@ -1,0 +1,24 @@
+# Words build.py would drop by rule, kept by judgement. Each one then ranks on
+# its own forms only (see the purpose block in build.py).
+
+# Spelled like a function word, but worth having: the noun or verb is common
+# and a child knows it.
+herre    # mine damer og herrer
+hint
+mot      # courage
+post
+tre      # tree
+vår      # spring
+
+# Contain a crude stem by accident.
+brunkrem
+korpulent
+manipulere
+manipulering
+negere
+offshore
+pikkels
+pikkolo
+profittere
+spikke
+trunk

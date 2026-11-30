@@ -19,7 +19,7 @@ file, one owner; a disagreement between lanes is settled here, not in code.
   | --- | --- | --- |
   | Lett / Easy | across →, down ↓ | the ~2,500 most common, 3–7 letters |
   | Middels / Medium | + diagonals ↘ ↗ | the ~12,000 most common, 3–9 letters |
-  | Vanskelig / Hard | all eight, backwards too | from rank ~2,500 on, 4–12 letters |
+  | Vanskelig / Hard | all eight, backwards too | ranks ~2,500–20,000, 4–12 letters |
 
 - Words per board: 8 → 7, 11 → 11, 14 → 15, 18 → 22.
 - **Selecting**: drag from the first letter to the last, *or* tap the first

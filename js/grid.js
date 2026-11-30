@@ -38,7 +38,8 @@ const DIRS = {
 const TIERS = {
   easy: [0, 2500, 3, 7],
   medium: [0, 12000, 3, 9],
-  hard: [2500, Infinity, 4, 12],
+  // Not the whole tail: past ~20,000 the words are real but obscure (dysprosium, extirpation).
+  hard: [2500, 20000, 4, 12],
 };
 
 const COUNT = { 8: 7, 11: 11, 14: 15, 18: 22 };

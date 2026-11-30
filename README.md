@@ -56,4 +56,10 @@ generator over a few hundred boards in each language.
 Sound: recorded instruments from the Versilian Community Sample Library
 (VCSL), CC0, played and rendered with raea.
 
-Words: see `tools/words/SOURCES.md`.
+Word lists: Norsk ordbank bokmål 2005 (Språkbanken, Nasjonalbiblioteket,
+CC BY 4.0); word frequencies from FrequencyWords by Hermit Dave (CC BY-SA
+4.0), counted from the OpenSubtitles2018 corpus (opensubtitles.org, via
+OPUS); 2of12id from 12dicts/AGID (© Kevin Atkinson and Alan Beale); WordNet
+3.0 (© 2006 Princeton University); LDNOOBW (CC BY 4.0). `words/nb.txt` and
+`words/en.txt` are CC BY-SA 4.0. Details and notices:
+`tools/words/SOURCES.md`.

@@ -164,8 +164,25 @@ function fit(W, H) {
   return { S, wide: false, pad, top };
 }
 
+/*
+ * The safe-area insets (a sideways phone's camera cutout, a gesture bar), as
+ * numbers. #play pads by them in CSS; the board must be sized inside them
+ * too, or the list runs under the cutout's opposite edge. A hidden probe is
+ * the one dependable way to read env() from script.
+ */
+const probe = document.createElement('div');
+probe.style.cssText =
+  'position:fixed;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)';
+document.body.appendChild(probe);
+function room() {
+  const cs = getComputedStyle(probe);
+  const [t, r, b, l] = [cs.paddingTop, cs.paddingRight, cs.paddingBottom, cs.paddingLeft].map((v) => parseFloat(v) || 0);
+  return { W: innerWidth - l - r, H: innerHeight - t - b };
+}
+
 function allowedSizes() {
-  const a = fit(innerWidth, innerHeight).S, b = fit(innerHeight, innerWidth).S;
+  const { W, H } = room();
+  const a = fit(W, H).S, b = fit(H, W).S;
   const S = Math.max(a, b);
   const ok = SIZES.filter((n) => (S * 0.91) / n >= MIN_CELL);
   return ok.length ? ok : [SIZES[0]];
@@ -173,17 +190,24 @@ function allowedSizes() {
 
 function layout() {
   const play = $('play');
-  const { S, wide, pad, top, listW } = fit(innerWidth, innerHeight);
+  const { W, H } = room();
+  const { S, wide, pad, top, listW } = fit(W, H);
   play.classList.toggle('wide', wide);
   play.style.setProperty('--pad', `${pad}px`);
   play.style.setProperty('--S', `${Math.floor(S)}px`);
   play.style.setProperty('--H', `${Math.floor(S * RATIO)}px`);
+  // Each shape clears the other's values: a phone turned from portrait kept
+  // portrait's 68 px top and pushed the board off the bottom (2026-11-30).
   if (wide) {
+    play.style.removeProperty('--top');
     play.style.setProperty('--listW', `${Math.floor(listW)}px`);
     // The list starts under the corner plates' row (10 + 48 px and a gap).
-    play.style.setProperty('--listTop', `${Math.max(0, 66 - (innerHeight - S * RATIO) / 2)}px`);
+    play.style.setProperty('--listTop', `${Math.max(0, 66 - (H - S * RATIO) / 2)}px`);
+  } else {
+    play.style.removeProperty('--listW');
+    play.style.removeProperty('--listTop');
+    play.style.setProperty('--top', `${top}px`);
   }
-  else play.style.setProperty('--top', `${top}px`);
   boardView.resize(S);
   ui.fitList();
   const allowed = allowedSizes();

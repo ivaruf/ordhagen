@@ -1,0 +1,17 @@
+{
+  "name": "Ordhagen — Find the words in the garden",
+  "short_name": "Ordhagen",
+  "description": "A word search in a cottage garden, in Norwegian and English. Choose the size and the difficulty and find the words hiding in the flower bed. New boards forever, offline too.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#3f7a2a",
+  "background_color": "#24461a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

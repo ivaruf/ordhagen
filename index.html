@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#3f7a2a" />
+    <meta name="description" content="A word search in a cottage garden, in Norwegian and English: choose the size and the difficulty, and find the words hiding in the flower bed." />
+    <title>Ordhagen</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/icon-180.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- The language before first paint, so the page never flashes the wrong
+         one: the hub's shared choice (arcade.lang.v1), Norwegian when there
+         is none. js/i18n.js reads the same key and owns it from then on. -->
+    <script>
+      (function () {
+        var l = "nb";
+        try {
+          if (localStorage.getItem("arcade.lang.v1") === "en") l = "en";
+        } catch (e) {}
+        document.documentElement.lang = l;
+      })();
+    </script>
+    <!-- Classic and first: it must survive anything the module graph does. -->
+    <script src="js/touch-guard.js"></script>
+    <!--
+      What quitting means here: back to the arcade when the arcade framed us,
+      closing the window when we are installed. arcade/exit.js decides that
+      and draws nothing; js/ui.js shows our own button only once
+      window.ArcadeExit has actually turned up. Classic and deferred: another
+      repo's file inside a module graph takes the game down with it when it
+      404s, and it is EXPECTED to 404 when this directory is served alone.
+    -->
+    <script src="../arcade/exit.js" defer data-handled="optional"></script>
+    <!-- A new version is taken on open, not on the visit after (arcade/update-on-open.js). -->
+    <script src="../arcade/update-on-open.js" defer data-handled="optional"></script>
+  </head>
+  <body>
+    <!--
+      The opening sting: a seed falls into the planter, sprouts and blooms,
+      and the flower opens onto the start screen. A curtain, never a gate,
+      skipped by any tap or key; see the file. ASYNC AND FIRST IN THE BODY:
+      it runs as soon as it is fetched, before any of the game's key
+      listeners exist, which is what lets the skipping key be swallowed.
+    -->
+    <script src="js/intro.js" async></script>
+
+    <!-- The painted garden (js/garden.js), behind everything, and the
+         butterflies and the bee, which fly behind the board, never over a letter. -->
+    <canvas id="garden" aria-hidden="true"></canvas>
+    <canvas id="life" aria-hidden="true"></canvas>
+
+    <!--
+      THE BOARD AND ITS LIST. js/main.js sizes them: the list beside the
+      board on a wide screen, under it on a tall one.
+    -->
+    <main id="play" hidden>
+      <div id="bed">
+        <canvas id="view" role="img" aria-label="Bokstavbrettet" data-i18n-aria="board.label"></canvas>
+      </div>
+      <aside id="list" aria-labelledby="list-title">
+        <header class="list-head">
+          <h2 id="list-title" data-i18n="list.title">Ord</h2>
+          <span id="list-count" class="count"></span>
+        </header>
+        <ul id="words"></ul>
+        <p class="list-tip" data-i18n="list.tip">Trykk på et ord for å få et hint.</p>
+      </aside>
+    </main>
+
+    <!-- Petals and the finale, in front of everything but the cards. -->
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <p id="say" class="sr-only" aria-live="polite"></p>
+    <!-- What the finger is covering, read out above it while it drags. -->
+    <div id="trace" aria-hidden="true" hidden></div>
+
+    <!-- The start screen. -->
+    <section id="start" class="card start" hidden>
+      <div class="title-block">
+        <h1 class="wordmark">
+          <span>Ordhagen</span>
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <g fill="#e8577a">
+              <ellipse cx="20" cy="10" rx="6" ry="8" />
+              <ellipse cx="20" cy="30" rx="6" ry="8" />
+              <ellipse cx="10" cy="20" rx="8" ry="6" />
+              <ellipse cx="30" cy="20" rx="8" ry="6" />
+            </g>
+            <g fill="#f08aa6">
+              <ellipse cx="13" cy="13" rx="6" ry="5" transform="rotate(45 13 13)" />
+              <ellipse cx="27" cy="27" rx="6" ry="5" transform="rotate(45 27 27)" />
+              <ellipse cx="27" cy="13" rx="6" ry="5" transform="rotate(-45 27 13)" />
+              <ellipse cx="13" cy="27" rx="6" ry="5" transform="rotate(-45 13 27)" />
+            </g>
+            <circle cx="20" cy="20" r="5.5" fill="#f5c542" />
+            <circle cx="18.5" cy="18.5" r="2" fill="#fff4c8" />
+          </svg>
+        </h1>
+        <p class="tag" data-i18n="start.tag">Finn ordene som gjemmer seg i hagebedet.</p>
+      </div>
+      <div class="setup">
+        <div class="field">
+          <span class="cap" id="size-cap" data-i18n="size">Størrelse</span>
+          <div class="seg" role="group" aria-labelledby="size-cap">
+            <button type="button" class="seg-btn" data-size="8" aria-pressed="false">8×8</button>
+            <button type="button" class="seg-btn" data-size="11" aria-pressed="true">11×11</button>
+            <button type="button" class="seg-btn" data-size="14" aria-pressed="false">14×14</button>
+            <button type="button" class="seg-btn" data-size="18" aria-pressed="false">18×18</button>
+          </div>
+        </div>
+        <div class="field">
+          <span class="cap" id="level-cap" data-i18n="level">Vanskelighet</span>
+          <div class="seg" role="group" aria-labelledby="level-cap">
+            <button type="button" class="seg-btn" data-level="easy" data-i18n="level.easy" aria-pressed="false">Lett</button>
+            <button type="button" class="seg-btn" data-level="medium" data-i18n="level.medium" aria-pressed="true">Middels</button>
+            <button type="button" class="seg-btn" data-level="hard" data-i18n="level.hard" aria-pressed="false">Vanskelig</button>
+          </div>
+          <p id="level-hint" class="hint"></p>
+        </div>
+      </div>
+      <div class="doors">
+        <button id="continue" class="go" type="button" data-i18n="continue" hidden>Fortsett</button>
+        <p id="continue-note" class="note" hidden></p>
+        <button id="new" class="go" type="button">Spill</button>
+        <p id="load-fail" class="note fail" data-i18n="load.fail" hidden>Fant ikke ordlista. Prøv igjen.</p>
+        <!-- UPDATE READY: only on the start screen, never over a board.
+             Owned end to end by js/update.js, which nothing imports. -->
+        <button id="update" class="go alt" type="button" hidden>
+          <span class="update-title">Ny versjon klar</span>
+          <span class="update-sub">Trykk for å hente den</span>
+        </button>
+        <button id="start-exit" class="go exit" type="button" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" /></svg>
+          <span class="exit-label">Tilbake til arkaden</span>
+        </button>
+        <p id="build" hidden></p>
+      </div>
+    </section>
+
+    <!--
+      THE MENU PANEL, the one door behind the three-bar plate (hub §2). Two
+      faces of one card, chosen by js/ui.js:
+        on a board  "Menu": Resume, Main menu
+        elsewhere   "Settings": a Back instead
+      Both carry MUSIC and EFFECTS, the language row, and the way back to the
+      arcade last. There is no separate sound panel.
+    -->
+    <section id="menu" class="card menu" hidden>
+      <div class="menu-head">
+        <h2 id="menu-title" data-i18n="menu">Meny</h2>
+        <p id="menu-tag" class="tag" data-i18n="menu.tag">Brettet ditt blir lagret.</p>
+      </div>
+      <div class="actions menu-actions">
+        <button id="menu-resume" class="go" type="button" data-i18n="resume">Fortsett</button>
+        <button id="menu-main" class="go alt" type="button" data-i18n="mainMenu">Hovedmeny</button>
+        <button id="menu-back" class="go alt" type="button" hidden data-i18n="back">Tilbake</button>
+      </div>
+      <div class="menu-settings">
+        <div class="vol-row">
+          <label for="vol-music" data-i18n="music">Musikk</label>
+          <input id="vol-music" type="range" min="0" max="100" step="5" value="60" />
+          <output id="vol-music-out" for="vol-music">60</output>
+        </div>
+        <div class="vol-row">
+          <label for="vol-sfx" data-i18n="sfx">Effekter</label>
+          <input id="vol-sfx" type="range" min="0" max="100" step="5" value="80" />
+          <output id="vol-sfx-out" for="vol-sfx">80</output>
+        </div>
+        <div class="lang-row">
+          <span class="cap" data-i18n="language">Språk</span>
+          <div class="seg" role="group" data-i18n-label="language" aria-label="Språk">
+            <button type="button" class="seg-btn" data-lang="nb" aria-pressed="true" lang="nb">
+              <svg class="flag" viewBox="0 0 22 16" aria-hidden="true">
+                <rect width="22" height="16" fill="#ba0c2f"/>
+                <path d="M6 0h4v16H6zM0 6h22v4H0z" fill="#fff"/>
+                <path d="M7 0h2v16H7zM0 7h22v2H0z" fill="#00205b"/>
+              </svg>
+              <span>Norsk</span>
+            </button>
+            <button type="button" class="seg-btn" data-lang="en" aria-pressed="false" lang="en">
+              <svg class="flag" viewBox="0 0 60 30" aria-hidden="true">
+                <clipPath id="uk-clip-menu"><path d="M0 0v30h60V0z"/></clipPath>
+                <clipPath id="uk-diag-menu"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath>
+                <g clip-path="url(#uk-clip-menu)">
+                  <path d="M0 0v30h60V0z" fill="#012169"/>
+                  <path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/>
+                  <path d="M0 0l60 30m0-30L0 30" clip-path="url(#uk-diag-menu)" stroke="#c8102e" stroke-width="4"/>
+                  <path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/>
+                  <path d="M30 0v30M0 15h60" stroke="#c8102e" stroke-width="6"/>
+                </g>
+              </svg>
+              <span>English</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <button id="menu-exit" class="go exit" type="button" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" /></svg>
+        <span class="exit-label">Tilbake til arkaden</span>
+      </button>
+    </section>
+
+    <!-- The garden in bloom. Escape is its secondary button: Main menu. -->
+    <section id="done" class="card done" hidden>
+      <h2 data-i18n="done.title">Hagen blomstrer!</h2>
+      <p id="done-text" class="tag"></p>
+      <div class="actions pair">
+        <button id="done-new" class="go" type="button" data-i18n="newBoard">Nytt brett</button>
+        <button id="done-main" class="go alt" type="button" data-i18n="mainMenu">Hovedmeny</button>
+      </div>
+    </section>
+
+    <!--
+      THE CORNER (hub §2): menu, sound, fullscreen, left to right, on every
+      screen. Fullscreen changes the window, sound changes the sound, and only
+      the menu touches the game. The glyphs are the hub's exact paths; CSS
+      picks each toggle's picture off aria-pressed.
+    -->
+    <div id="corner">
+      <button id="menu-btn" class="icon-button" type="button" aria-label="Meny" title="Meny" data-i18n-label="menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+      <button id="sound-btn" class="icon-button" type="button" aria-pressed="false" aria-label="Lyd av" title="Lyd av">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M11 5 6 9H3v6h3l5 4Z" />
+          <path class="icon-waves" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" />
+          <path class="icon-slash" d="m15.5 9.5 6 5m0-5-6 5" />
+        </svg>
+      </button>
+      <button id="screen-toggle" class="icon-button" type="button" aria-pressed="false" aria-label="Fullskjerm" title="Fullskjerm" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="icon-expand" d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6" />
+          <path class="icon-contract" d="M3 9h6V3M21 9h-6V3M3 15h6v6M21 15h-6v6" />
+        </svg>
+      </button>
+    </div>
+
+    <noscript>
+      <p class="noscript">Ordhagen trenger JavaScript. / Ordhagen needs JavaScript.</p>
+    </noscript>
+
+    <!--
+      Crash bar. A module script reports its whole import graph through the
+      one <script> tag, so a failure here names js/main.js even when the file
+      that failed was one of its imports — the message says so.
+    -->
+    <div id="crash" role="alert" hidden></div>
+    <script>
+      (function () {
+        var WORDS = {
+          nb: {
+            load: "Et skript kunne ikke lastes: ",
+            hint: " (er det js/main.js, kan den egentlige feilen være en av filene den importerer)",
+            broke: "Noe gikk i stykker: ",
+          },
+          en: {
+            load: "A script failed to load: ",
+            hint: " (if this is js/main.js, the real culprit may be one of its imports)",
+            broke: "Something broke: ",
+          },
+        };
+        function w() {
+          return WORDS[document.documentElement.lang] || WORDS.nb;
+        }
+        var bar = document.getElementById("crash");
+        function show(msg) {
+          bar.textContent = msg;
+          bar.hidden = false;
+        }
+        window.addEventListener(
+          "error",
+          function (e) {
+            var t = e.target;
+            // A picture or a stylesheet that fails to load is not a crash.
+            if (t && t !== window && t.tagName !== "SCRIPT") return;
+            if (t && t.tagName === "SCRIPT" && t.dataset && t.dataset.handled) return;
+            if (t && t.tagName === "SCRIPT") {
+              show(w().load + t.src + w().hint);
+              return;
+            }
+            show(w().broke + (e.message || e.type));
+          },
+          true,
+        );
+        window.addEventListener("unhandledrejection", function (e) {
+          show(w().broke + (e.reason && e.reason.message ? e.reason.message : e.reason));
+        });
+      })();
+    </script>
+    <!-- The update button and the fullscreen plate, each in a graph of its
+         own and ahead of the game's, so a boot failure takes neither. -->
+    <script type="module" src="js/update.js"></script>
+    <script type="module" src="js/screen.js"></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

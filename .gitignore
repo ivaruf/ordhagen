@@ -1,0 +1,5 @@
+# raea: the fetched samples and the renders (tools/audio/build.sh makes both again)
+tools/audio/media/
+tools/audio/out/
+# the downloaded dictionary sources (tools/words/build makes them again)
+tools/words/src/
